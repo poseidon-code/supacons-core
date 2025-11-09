@@ -1,0 +1,21 @@
+{
+    "name": "supacons-core",
+    "version": "6.7.2",
+    "description": "Supacons Core is the backbone of Supacons icons. Font icons ripped from popular Font Awesome 6 icon pack including all Pro icons !",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/poseidon-code/supacons/tree/core"
+    },
+    "homepage": "https://supacons.netlify.app",
+    "author": "poseidon-code",
+    "license": "MIT",
+    "scripts": {
+        "dev": "sass --no-source-map --watch sass:css",
+        "compile": "sass --no-source-map sass:css",
+        "build": "sass --no-source-map --style compressed css:dist",
+        "clean": "rm -rf css/* dist/*"
+    },
+    "devDependencies": {
+        "sass": "^1.63.6"
+    }
+}

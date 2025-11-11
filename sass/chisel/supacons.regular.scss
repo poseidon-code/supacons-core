@@ -1,0 +1,17 @@
+@use "../icons";
+@use "../functions";
+@use "../variables";
+
+@use "../_fonts/_chisel/regular";
+
+.fa-chisel.fa-regular::before {
+    font: map-get(variables.$fontsChisel, "regular");
+    display: inline-block;
+    text-rendering: auto;
+}
+
+@each $name, $glyph in icons.$generic {
+    .fa-#{$name}::before {
+        content: functions.primary($glyph);
+    }
+}

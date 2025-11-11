@@ -7,7 +7,7 @@
 @import "./_fonts/_duotone/all";
 @import "./_fonts/_sharp-duotone/all";
 @import "./_fonts/_sharp/all";
-
+@import "./_fonts/_chisel/all";
 
 // Brands Icons Font style
 @each $type, $font in variables.$fontsBrands {
@@ -18,7 +18,6 @@
     }
 }
 
-
 // Classic Icons Font style
 @each $type, $font in variables.$fontsClassic {
     .fa-#{$type}::before {
@@ -27,8 +26,6 @@
         text-rendering: auto;
     }
 }
-
-
 
 // Duotone Icons Font style
 @each $type, $font in variables.$fontsDuotone {
@@ -57,7 +54,6 @@
         }
     }
 }
-
 
 // Sharp Duotone Icons Font style
 @each $type, $font in variables.$fontsSharpDuotone {
@@ -96,6 +92,14 @@
     }
 }
 
+// Chisel Icons Font style
+@each $type, $font in variables.$fontsChisel {
+    .fa-chisel.fa-#{$type}::before {
+        font: $font;
+        display: inline-block;
+        text-rendering: auto;
+    }
+}
 
 // all the classes for Brand Icons
 @each $name, $glyph in icons.$brands {

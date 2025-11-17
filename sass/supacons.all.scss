@@ -8,6 +8,7 @@
 @import "./_fonts/_sharp-duotone/all";
 @import "./_fonts/_sharp/all";
 @import "./_fonts/_chisel/all";
+@import "./_fonts/_etch/all";
 
 // Brands Icons Font style
 @each $type, $font in variables.$fontsBrands {
@@ -95,6 +96,15 @@
 // Chisel Icons Font style
 @each $type, $font in variables.$fontsChisel {
     .fa-chisel.fa-#{$type}::before {
+        font: $font;
+        display: inline-block;
+        text-rendering: auto;
+    }
+}
+
+// Etch Icons Font style
+@each $type, $font in variables.$fontsEtch {
+    .fa-etch.fa-#{$type}::before {
         font: $font;
         display: inline-block;
         text-rendering: auto;

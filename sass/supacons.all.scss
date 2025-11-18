@@ -9,6 +9,7 @@
 @import "./_fonts/_sharp/all";
 @import "./_fonts/_chisel/all";
 @import "./_fonts/_etch/all";
+@import "./_fonts/_jelly/all";
 
 // Brands Icons Font style
 @each $type, $font in variables.$fontsBrands {
@@ -105,6 +106,15 @@
 // Etch Icons Font style
 @each $type, $font in variables.$fontsEtch {
     .fa-etch.fa-#{$type}::before {
+        font: $font;
+        display: inline-block;
+        text-rendering: auto;
+    }
+}
+
+// Jelly Icons Font style
+@each $type, $font in variables.$fontsJelly {
+    .fa-jelly.fa-#{$type}::before {
         font: $font;
         display: inline-block;
         text-rendering: auto;

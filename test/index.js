@@ -7,6 +7,7 @@ const sharpIcons = document.getElementById("sharp");
 const chiselIcons = document.getElementById("chisel");
 const brandIcons = document.getElementById("brands");
 const etchIcons = document.getElementById("etch");
+const jellyIcons = document.getElementById("jelly");
 
 for (let name in generic) {
     const newRow = classicIcons.insertRow(classicIcons.rows.length);
@@ -66,6 +67,14 @@ for (let name in generic) {
     newRow.insertCell(0).innerText = name;
     newRow.insertCell(1).innerText = generic[name];
     newRow.insertCell(2).innerHTML = `<i class="fa-etch fa-solid fa-${name}"></i>`;
+}
+
+for (let name in generic) {
+    const newRow = jellyIcons.insertRow(jellyIcons.rows.length);
+
+    newRow.insertCell(0).innerText = name;
+    newRow.insertCell(1).innerText = generic[name];
+    newRow.insertCell(2).innerHTML = `<i class="fa-jelly fa-regular fa-${name}"></i>`;
 }
 
 for (let name in brands) {

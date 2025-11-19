@@ -4,10 +4,11 @@ const classicIcons = document.getElementById("classic");
 const duotoneIcons = document.getElementById("duotone");
 const sharpDuotoneIcons = document.getElementById("sharp_duotone");
 const sharpIcons = document.getElementById("sharp");
-const chiselIcons = document.getElementById("chisel");
 const brandIcons = document.getElementById("brands");
+const chiselIcons = document.getElementById("chisel");
 const etchIcons = document.getElementById("etch");
 const jellyIcons = document.getElementById("jelly");
+const jellyDuoIcons = document.getElementById("jelly-duo");
 
 for (let name in generic) {
     const newRow = classicIcons.insertRow(classicIcons.rows.length);
@@ -53,6 +54,14 @@ for (let name in generic) {
     newRow.insertCell(5).innerHTML = `<i class="fa-sharp fa-thin fa-${name}"></i>`;
 }
 
+for (let name in brands) {
+    const newRow = brandIcons.insertRow(brandIcons.rows.length);
+
+    newRow.insertCell(0).innerText = name;
+    newRow.insertCell(1).innerText = brands[name];
+    newRow.insertCell(2).innerHTML = `<i class="fa-brands fa-${name}"></i>`;
+}
+
 for (let name in generic) {
     const newRow = chiselIcons.insertRow(chiselIcons.rows.length);
 
@@ -77,10 +86,10 @@ for (let name in generic) {
     newRow.insertCell(2).innerHTML = `<i class="fa-jelly fa-regular fa-${name}"></i>`;
 }
 
-for (let name in brands) {
-    const newRow = brandIcons.insertRow(brandIcons.rows.length);
+for (let name in generic) {
+    const newRow = jellyDuoIcons.insertRow(jellyDuoIcons.rows.length);
 
     newRow.insertCell(0).innerText = name;
-    newRow.insertCell(1).innerText = brands[name];
-    newRow.insertCell(2).innerHTML = `<i class="fa-brands fa-${name}"></i>`;
+    newRow.insertCell(1).innerText = generic[name];
+    newRow.insertCell(2).innerHTML = `<i class="fa-jelly-duo fa-regular fa-${name}"></i>`;
 }

@@ -11,6 +11,7 @@
 @import "./_fonts/_etch/all";
 @import "./_fonts/_jelly/all";
 @import "./_fonts/_jelly-duo/all";
+@import "./_fonts/_jelly-fill/all";
 
 // Brands Icons Font style
 @each $type, $font in variables.$fontsBrands {
@@ -147,6 +148,15 @@
                 opacity: 0.4;
             }
         }
+    }
+}
+
+// Jelly Fill Icons Font style
+@each $type, $font in variables.$fontsJellyFill {
+    .fa-jelly-fill.fa-#{$type}::before {
+        font: $font;
+        display: inline-block;
+        text-rendering: auto;
     }
 }
 

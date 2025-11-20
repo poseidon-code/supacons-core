@@ -1,0 +1,17 @@
+@use "../icons";
+@use "../functions";
+@use "../variables";
+
+@use "../_fonts/_jelly-fill/regular";
+
+.fa-jelly-fill.fa-regular::before {
+    font: map-get(variables.$fontsJellyFill, "regular");
+    display: inline-block;
+    text-rendering: auto;
+}
+
+@each $name, $glyph in icons.$generic {
+    .fa-#{$name}::before {
+        content: functions.primary($glyph);
+    }
+}

@@ -12,6 +12,7 @@
 @import "./_fonts/_jelly/all";
 @import "./_fonts/_jelly-duo/all";
 @import "./_fonts/_jelly-fill/all";
+@import "./_fonts/_notdog/all";
 
 // Brands Icons Font style
 @each $type, $font in variables.$fontsBrands {
@@ -154,6 +155,15 @@
 // Jelly Fill Icons Font style
 @each $type, $font in variables.$fontsJellyFill {
     .fa-jelly-fill.fa-#{$type}::before {
+        font: $font;
+        display: inline-block;
+        text-rendering: auto;
+    }
+}
+
+// Notdog Icons Font style
+@each $type, $font in variables.$fontsNotdog {
+    .fa-notdog.fa-#{$type}::before {
         font: $font;
         display: inline-block;
         text-rendering: auto;

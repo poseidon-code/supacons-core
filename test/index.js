@@ -10,6 +10,7 @@ const etchIcons = document.getElementById("etch");
 const jellyIcons = document.getElementById("jelly");
 const jellyDuoIcons = document.getElementById("jelly-duo");
 const jellyFillIcons = document.getElementById("jelly-fill");
+const notdogIcons = document.getElementById("notdog");
 
 for (let name in generic) {
     const newRow = classicIcons.insertRow(classicIcons.rows.length);
@@ -101,4 +102,12 @@ for (let name in generic) {
     newRow.insertCell(0).innerText = name;
     newRow.insertCell(1).innerText = generic[name];
     newRow.insertCell(2).innerHTML = `<i class="fa-jelly-fill fa-regular fa-${name}"></i>`;
+}
+
+for (let name in generic) {
+    const newRow = notdogIcons.insertRow(notdogIcons.rows.length);
+
+    newRow.insertCell(0).innerText = name;
+    newRow.insertCell(1).innerText = generic[name];
+    newRow.insertCell(2).innerHTML = `<i class="fa-notdog fa-solid fa-${name}"></i>`;
 }

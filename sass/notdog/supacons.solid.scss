@@ -1,0 +1,17 @@
+@use "../icons";
+@use "../functions";
+@use "../variables";
+
+@use "../_fonts/_notdog/solid";
+
+.fa-notdog.fa-solid::before {
+    font: map-get(variables.$fontsNotdog, "solid");
+    display: inline-block;
+    text-rendering: auto;
+}
+
+@each $name, $glyph in icons.$generic {
+    .fa-#{$name}::before {
+        content: functions.primary($glyph);
+    }
+}

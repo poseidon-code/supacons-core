@@ -14,6 +14,7 @@
 @import "./_fonts/_jelly-fill/all";
 @import "./_fonts/_notdog/all";
 @import "./_fonts/_notdog-duo/all";
+@import "./_fonts/_slab/all";
 
 // Brands Icons Font style
 @each $type, $font in variables.$fontsBrands {
@@ -196,6 +197,15 @@
                 opacity: 0.4;
             }
         }
+    }
+}
+
+// Slab Icons Font style
+@each $type, $font in variables.$fontsSlab {
+    .fa-slab.fa-#{$type}::before {
+        font: $font;
+        display: inline-block;
+        text-rendering: auto;
     }
 }
 

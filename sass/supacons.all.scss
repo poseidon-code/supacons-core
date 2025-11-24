@@ -15,6 +15,7 @@
 @import "./_fonts/_notdog/all";
 @import "./_fonts/_notdog-duo/all";
 @import "./_fonts/_slab/all";
+@import "./_fonts/_slab-press/all";
 
 // Brands Icons Font style
 @each $type, $font in variables.$fontsBrands {
@@ -203,6 +204,15 @@
 // Slab Icons Font style
 @each $type, $font in variables.$fontsSlab {
     .fa-slab.fa-#{$type}::before {
+        font: $font;
+        display: inline-block;
+        text-rendering: auto;
+    }
+}
+
+// Slab Press Icons Font style
+@each $type, $font in variables.$fontsSlabPress {
+    .fa-slab-press.fa-#{$type}::before {
         font: $font;
         display: inline-block;
         text-rendering: auto;

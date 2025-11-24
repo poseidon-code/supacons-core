@@ -13,6 +13,7 @@ const jellyFillIcons = document.getElementById("jelly-fill");
 const notdogIcons = document.getElementById("notdog");
 const notdogDuoIcons = document.getElementById("notdog-duo");
 const slabIcons = document.getElementById("slab");
+const slabPressIcons = document.getElementById("slab-press");
 
 for (let name in generic) {
     const newRow = classicIcons.insertRow(classicIcons.rows.length);
@@ -128,4 +129,12 @@ for (let name in generic) {
     newRow.insertCell(0).innerText = name;
     newRow.insertCell(1).innerText = generic[name];
     newRow.insertCell(2).innerHTML = `<i class="fa-slab fa-regular fa-${name}"></i>`;
+}
+
+for (let name in generic) {
+    const newRow = slabPressIcons.insertRow(slabPressIcons.rows.length);
+
+    newRow.insertCell(0).innerText = name;
+    newRow.insertCell(1).innerText = generic[name];
+    newRow.insertCell(2).innerHTML = `<i class="fa-slab-press fa-regular fa-${name}"></i>`;
 }

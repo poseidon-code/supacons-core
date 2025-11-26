@@ -17,6 +17,7 @@
 @import "./_fonts/_slab/all";
 @import "./_fonts/_slab-press/all";
 @import "./_fonts/_thumbprint/all";
+@import "./_fonts/_utility/all";
 
 // Brands Icons Font style
 @each $type, $font in variables.$fontsBrands {
@@ -245,6 +246,15 @@
                 opacity: 0.4;
             }
         }
+    }
+}
+
+// Utility Icons Font style
+@each $type, $font in variables.$fontsUtility {
+    .fa-utility.fa-#{$type}::before {
+        font: $font;
+        display: inline-block;
+        text-rendering: auto;
     }
 }
 

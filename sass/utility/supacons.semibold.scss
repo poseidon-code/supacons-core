@@ -1,0 +1,17 @@
+@use "../icons";
+@use "../functions";
+@use "../variables";
+
+@use "../_fonts/_utility/semibold";
+
+.fa-utility.fa-semibold::before {
+    font: map-get(variables.$fontsUtility, "semibold");
+    display: inline-block;
+    text-rendering: auto;
+}
+
+@each $name, $glyph in icons.$generic {
+    .fa-#{$name}::before {
+        content: functions.primary($glyph);
+    }
+}

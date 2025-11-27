@@ -16,6 +16,7 @@ const slabIcons = document.getElementById("slab");
 const slabPressIcons = document.getElementById("slab-press");
 const thumbprintIcons = document.getElementById("thumbprint");
 const utilityIcons = document.getElementById("utility");
+const utilityDuoIcons = document.getElementById("utility-duo");
 
 for (let name in generic) {
     const newRow = classicIcons.insertRow(classicIcons.rows.length);
@@ -155,4 +156,12 @@ for (let name in generic) {
     newRow.insertCell(0).innerText = name;
     newRow.insertCell(1).innerText = generic[name];
     newRow.insertCell(2).innerHTML = `<i class="fa-utility fa-semibold fa-${name}"></i>`;
+}
+
+for (let name in generic) {
+    const newRow = utilityDuoIcons.insertRow(utilityDuoIcons.rows.length);
+
+    newRow.insertCell(0).innerText = name;
+    newRow.insertCell(1).innerText = generic[name];
+    newRow.insertCell(2).innerHTML = `<i class="fa-utility-duo fa-semibold fa-${name}"></i>`;
 }

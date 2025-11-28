@@ -19,6 +19,7 @@
 @import "./_fonts/_thumbprint/all";
 @import "./_fonts/_utility/all";
 @import "./_fonts/_utility-duo/all";
+@import "./_fonts/_utility-fill/all";
 
 // Brands Icons Font style
 @each $type, $font in variables.$fontsBrands {
@@ -284,6 +285,15 @@
                 opacity: 0.4;
             }
         }
+    }
+}
+
+// Utility Fill Icons Font style
+@each $type, $font in variables.$fontsUtilityFill {
+    .fa-utility-fill.fa-#{$type}::before {
+        font: $font;
+        display: inline-block;
+        text-rendering: auto;
     }
 }
 

@@ -20,6 +20,7 @@
 @import "./_fonts/_utility/all";
 @import "./_fonts/_utility-duo/all";
 @import "./_fonts/_utility-fill/all";
+@import "./_fonts/_whiteboard/all";
 
 // Brands Icons Font style
 @each $type, $font in variables.$fontsBrands {
@@ -291,6 +292,15 @@
 // Utility Fill Icons Font style
 @each $type, $font in variables.$fontsUtilityFill {
     .fa-utility-fill.fa-#{$type}::before {
+        font: $font;
+        display: inline-block;
+        text-rendering: auto;
+    }
+}
+
+// Whiteboard Icons Font style
+@each $type, $font in variables.$fontsWhiteboard {
+    .fa-whiteboard.fa-#{$type}::before {
         font: $font;
         display: inline-block;
         text-rendering: auto;

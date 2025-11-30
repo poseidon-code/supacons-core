@@ -1,17 +1,38 @@
 /*
-FontAwesome Version             : 6
-FontAwesome Release Version     : 6.7.2
-Supacons Version                : 6
-Supacons Release Version        : 6.7.2
-Supacons Core Version           : 6
-Supacons Core Release Version   : 6.7.2
-Scrapper Version                : 6
+FontAwesome Version             : 7
+FontAwesome Release Version     : 7.1.0
+Supacons Version                : 7
+Supacons Release Version        : 7.1.0
+Supacons Core Version           : 7
+Supacons Core Release Version   : 7.1.0
+Scrapper Version                : 7
 ------------------------------------------
-Last Updated Date               : 06-07-2025
-Total Generic Icons             : 3323 (incl. 4 mutuals to brands)
-Total Brand Icons               : 495
-Total Icons                     : 3814
-Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
+Last Updated Date               : 10-11-2025
+Total Generic Icons             : 3692 (incl. 4 mutual to brands)
+Total Brand Icons               : 515
+Total Icons                     : 4287
+------------------------------------------
+Brands                      : brands                                    = 515
+Classic                     : solid, regular, light, thin   = 3692 * 4  = 14768
+Sharp                       : solid, regular, light, thin   = 3692 * 4  = 14768
+Duotone                     : solid, regular, light, thin   = 3692 * 4  = 14768
+Sharp Duotone               : solid, regular, light, thin   = 3692 * 4  = 14768
+Chisel                      : regular                                   = 209
+Etch                        : solid                                     = 207
+Jelly                       : regular                                   = 237
+Jelly Duo                   : regular                                   = 237
+Jelly Fill                  : regular                                   = 237
+Notdog                      : solid                                     = 217
+Notdog Duo                  : solid                                     = 217
+Slab                        : regular                                   = 208
+Slab Press                  : regular                                   = 208
+Thumbprint                  : light                                     = 204
+Utility                     : semibold                                  = 338
+Utility Duo                 : semibold                                  = 338
+Utility Fill                : semibold                                  = 338
+Whiteboard                  : semibold                                  = 337
+------------------------------------------
+Total Icons                 : 63119
 */
 
 $generic: (
@@ -3706,7 +3727,7 @@ $generic: (
     "y": "59",
     "yen-sign": "f157",
     "yin-yang": "f6ad",
-    "z": "5a"
+    "z": "5a",
 );
 
 $brands: (
@@ -4224,5 +4245,5 @@ $brands: (
     "yelp": "f1e9",
     "yoast": "f2b1",
     "youtube": "f167",
-    "zhihu": "f63f"
+    "zhihu": "f63f",
 );

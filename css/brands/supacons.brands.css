@@ -1,17 +1,38 @@
 /*
-FontAwesome Version             : 6
-FontAwesome Release Version     : 6.7.2
-Supacons Version                : 6
-Supacons Release Version        : 6.7.2
-Supacons Core Version           : 6
-Supacons Core Release Version   : 6.7.2
-Scrapper Version                : 6
+FontAwesome Version             : 7
+FontAwesome Release Version     : 7.1.0
+Supacons Version                : 7
+Supacons Release Version        : 7.1.0
+Supacons Core Version           : 7
+Supacons Core Release Version   : 7.1.0
+Scrapper Version                : 7
 ------------------------------------------
-Last Updated Date               : 06-07-2025
-Total Generic Icons             : 3323 (incl. 4 mutuals to brands)
-Total Brand Icons               : 495
-Total Icons                     : 3814
-Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
+Last Updated Date               : 10-11-2025
+Total Generic Icons             : 3692 (incl. 4 mutual to brands)
+Total Brand Icons               : 515
+Total Icons                     : 4287
+------------------------------------------
+Brands                      : brands                                    = 515
+Classic                     : solid, regular, light, thin   = 3692 * 4  = 14768
+Sharp                       : solid, regular, light, thin   = 3692 * 4  = 14768
+Duotone                     : solid, regular, light, thin   = 3692 * 4  = 14768
+Sharp Duotone               : solid, regular, light, thin   = 3692 * 4  = 14768
+Chisel                      : regular                                   = 209
+Etch                        : solid                                     = 207
+Jelly                       : regular                                   = 237
+Jelly Duo                   : regular                                   = 237
+Jelly Fill                  : regular                                   = 237
+Notdog                      : solid                                     = 217
+Notdog Duo                  : solid                                     = 217
+Slab                        : regular                                   = 208
+Slab Press                  : regular                                   = 208
+Thumbprint                  : light                                     = 204
+Utility                     : semibold                                  = 338
+Utility Duo                 : semibold                                  = 338
+Utility Fill                : semibold                                  = 338
+Whiteboard                  : semibold                                  = 337
+------------------------------------------
+Total Icons                 : 63119
 */
 @font-face {
   font-family: "Supacons Brands";
@@ -242,6 +263,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-canadian-maple-leaf::before {
   content: "\f785";
+}
+
+.fa-cash-app::before {
+  content: "\e7d4";
 }
 
 .fa-cc-amazon-pay::before {
@@ -496,6 +521,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f393";
 }
 
+.fa-disqus::before {
+  content: "\e7d5";
+}
+
 .fa-dochub::before {
   content: "\f394";
 }
@@ -520,6 +549,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f1a9";
 }
 
+.fa-duolingo::before {
+  content: "\e812";
+}
+
 .fa-dyalog::before {
   content: "\f399";
 }
@@ -542,6 +575,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-elementor::before {
   content: "\f430";
+}
+
+.fa-eleventy::before {
+  content: "\e7d6";
 }
 
 .fa-ello::before {
@@ -948,6 +985,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5fa";
 }
 
+.fa-kakao-talk::before {
+  content: "\e7d7";
+}
+
 .fa-keybase::before {
   content: "\f4f5";
 }
@@ -1000,12 +1041,24 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f0e1";
 }
 
+.fa-linktree::before {
+  content: "\e7d8";
+}
+
 .fa-linode::before {
   content: "\f2b8";
 }
 
 .fa-linux::before {
   content: "\f17c";
+}
+
+.fa-lumon::before {
+  content: "\e7e2";
+}
+
+.fa-lumon-drop::before {
+  content: "\e7e3";
 }
 
 .fa-lyft::before {
@@ -1132,6 +1185,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f3d3";
 }
 
+.fa-notion::before {
+  content: "\e7d9";
+}
+
 .fa-npm::before {
   content: "\f3d4";
 }
@@ -1158,6 +1215,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-old-republic::before {
   content: "\f510";
+}
+
+.fa-openai::before {
+  content: "\e7cf";
 }
 
 .fa-opencart::before {
@@ -1202,6 +1263,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-palfed::before {
   content: "\f3d8";
+}
+
+.fa-pandora::before {
+  content: "\e7da";
 }
 
 .fa-patreon::before {
@@ -1262,6 +1327,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-pix::before {
   content: "\e43a";
+}
+
+.fa-pixelfed::before {
+  content: "\e7db";
 }
 
 .fa-pixiv::before {
@@ -1512,6 +1581,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f082";
 }
 
+.fa-square-figma::before {
+  content: "\e7e4";
+}
+
 .fa-square-font-awesome::before {
   content: "\e5ad";
 }
@@ -1554,6 +1627,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-square-letterboxd::before {
   content: "\e62e";
+}
+
+.fa-square-linkedin::before {
+  content: "\e7d0";
 }
 
 .fa-square-odnoklassniki::before {
@@ -1696,6 +1773,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f3f9";
 }
 
+.fa-supportnow::before {
+  content: "\e833";
+}
+
 .fa-suse::before {
   content: "\f7d6";
 }
@@ -1720,6 +1801,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f1d5";
 }
 
+.fa-tex::before {
+  content: "\e7ff";
+}
+
 .fa-the-red-yeti::before {
   content: "\f69d";
 }
@@ -1740,8 +1825,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e618";
 }
 
+.fa-tidal::before {
+  content: "\e7dc";
+}
+
 .fa-tiktok::before {
   content: "\e07b";
+}
+
+.fa-tor-browser::before {
+  content: "\e838";
 }
 
 .fa-trade-federation::before {
@@ -1860,8 +1953,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f40b";
 }
 
+.fa-vsco::before {
+  content: "\e7dd";
+}
+
 .fa-vuejs::before {
   content: "\f41f";
+}
+
+.fa-w3c::before {
+  content: "\e7de";
 }
 
 .fa-watchman-monitoring::before {

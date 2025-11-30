@@ -1,17 +1,38 @@
 /*
-FontAwesome Version             : 6
-FontAwesome Release Version     : 6.7.2
-Supacons Version                : 6
-Supacons Release Version        : 6.7.2
-Supacons Core Version           : 6
-Supacons Core Release Version   : 6.7.2
-Scrapper Version                : 6
+FontAwesome Version             : 7
+FontAwesome Release Version     : 7.1.0
+Supacons Version                : 7
+Supacons Release Version        : 7.1.0
+Supacons Core Version           : 7
+Supacons Core Release Version   : 7.1.0
+Scrapper Version                : 7
 ------------------------------------------
-Last Updated Date               : 06-07-2025
-Total Generic Icons             : 3323 (incl. 4 mutuals to brands)
-Total Brand Icons               : 495
-Total Icons                     : 3814
-Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
+Last Updated Date               : 10-11-2025
+Total Generic Icons             : 3692 (incl. 4 mutual to brands)
+Total Brand Icons               : 515
+Total Icons                     : 4287
+------------------------------------------
+Brands                      : brands                                    = 515
+Classic                     : solid, regular, light, thin   = 3692 * 4  = 14768
+Sharp                       : solid, regular, light, thin   = 3692 * 4  = 14768
+Duotone                     : solid, regular, light, thin   = 3692 * 4  = 14768
+Sharp Duotone               : solid, regular, light, thin   = 3692 * 4  = 14768
+Chisel                      : regular                                   = 209
+Etch                        : solid                                     = 207
+Jelly                       : regular                                   = 237
+Jelly Duo                   : regular                                   = 237
+Jelly Fill                  : regular                                   = 237
+Notdog                      : solid                                     = 217
+Notdog Duo                  : solid                                     = 217
+Slab                        : regular                                   = 208
+Slab Press                  : regular                                   = 208
+Thumbprint                  : light                                     = 204
+Utility                     : semibold                                  = 338
+Utility Duo                 : semibold                                  = 338
+Utility Fill                : semibold                                  = 338
+Whiteboard                  : semibold                                  = 337
+------------------------------------------
+Total Icons                 : 63119
 */
 @font-face {
   font-family: "Supacons Sharp Duotone Light";
@@ -105,6 +126,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f2bb\f2bb";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-aeropress::after {
+  content: "\e82b\e82b";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-air-conditioner::after {
   content: "\f8f4\f8f4";
   opacity: 0.4;
@@ -113,12 +138,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e089\e089";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-airplay-audio::after {
+  content: "\e77b\e77b";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-alarm-clock::after {
   content: "\f34e\f34e";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-alarm-exclamation::after {
   content: "\f843\f843";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-alarm-minus::after {
+  content: "\e803\e803";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-alarm-plus::after {
@@ -183,6 +216,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-align-slash::after {
   content: "\f846\f846";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-almost-equal-to::after {
+  content: "\e818\e818";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-alt::after {
@@ -349,6 +386,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f175\f175";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-arrow-down-long-to-line::after {
+  content: "\e6b7\e6b7";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-arrow-down-right::after {
   content: "\e093\e093";
   opacity: 0.4;
@@ -409,12 +450,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f060\f060";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-arrow-left-arrow-right::after {
+  content: "\e6b8\e6b8";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-arrow-left-from-arc::after {
   content: "\e615\e615";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-arrow-left-from-bracket::after {
   content: "\e668\e668";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-left-from-dotted-line::after {
+  content: "\e6b9\e6b9";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-arrow-left-from-line::after {
@@ -435,6 +484,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-arrow-left-to-bracket::after {
   content: "\e669\e669";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-left-to-dotted-line::after {
+  content: "\e6ba\e6ba";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-arrow-left-to-line::after {
@@ -465,6 +518,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f08b\f08b";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-arrow-right-from-dotted-line::after {
+  content: "\e6bb\e6bb";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-arrow-right-from-line::after {
   content: "\f343\f343";
   opacity: 0.4;
@@ -489,6 +546,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e4b3\e4b3";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-arrow-right-to-dotted-line::after {
+  content: "\e6bc\e6bc";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-arrow-right-to-line::after {
   content: "\f340\f340";
   opacity: 0.4;
@@ -497,8 +558,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f0e2\f0e2";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-arrow-rotate-left-10::after {
+  content: "\e836\e836";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-arrow-rotate-right::after {
   content: "\f01e\f01e";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-rotate-right-10::after {
+  content: "\e837\e837";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-arrow-trend-down::after {
@@ -539,6 +608,38 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-arrow-turn-up::after {
   content: "\f148\f148";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-u-turn-down-left::after {
+  content: "\e7e7\e7e7";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-u-turn-down-right::after {
+  content: "\e7e8\e7e8";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-u-turn-left-down::after {
+  content: "\e7e9\e7e9";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-u-turn-left-up::after {
+  content: "\e7ea\e7ea";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-u-turn-right-down::after {
+  content: "\e7eb\e7eb";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-u-turn-right-up::after {
+  content: "\e7ec\e7ec";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-u-turn-up-left::after {
+  content: "\e7ed\e7ed";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-u-turn-up-right::after {
+  content: "\e7ee\e7ee";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-arrow-up::after {
@@ -603,6 +704,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-arrow-up-long::after {
   content: "\f176\f176";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-arrow-up-long-to-line::after {
+  content: "\e6bd\e6bd";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-arrow-up-right::after {
@@ -793,6 +898,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e0a9\e0a9";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-australian-dollar-sign::after {
+  content: "\e6fe\e6fe";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-avocado::after {
   content: "\e0aa\e0aa";
   opacity: 0.4;
@@ -921,6 +1030,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f77e\f77e";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-ball-yarn::after {
+  content: "\e6ce\e6ce";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-balloon::after {
   content: "\e2e3\e2e3";
   opacity: 0.4;
@@ -969,6 +1082,30 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f8a3\f8a3";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-bar-progress::after {
+  content: "\e6a4\e6a4";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-bar-progress-empty::after {
+  content: "\e6a5\e6a5";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-bar-progress-full::after {
+  content: "\e6a6\e6a6";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-bar-progress-half::after {
+  content: "\e6a7\e6a7";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-bar-progress-quarter::after {
+  content: "\e6a8\e6a8";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-bar-progress-three-quarters::after {
+  content: "\e6a9\e6a9";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-barcode::after {
   content: "\f02a\f02a";
   opacity: 0.4;
@@ -979,6 +1116,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-barcode-scan::after {
   content: "\f465\f465";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-barn::after {
+  content: "\e6c7\e6c7";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-bars::after {
@@ -1003,6 +1144,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-baseball::after {
   content: "\f433\f433";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-baseball-bat::after {
+  content: "\e7e5\e7e5";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-baseball-bat-ball::after {
@@ -1163,6 +1308,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-billboard::after {
   content: "\e5cd\e5cd";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-bin::after {
+  content: "\e763\e763";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-bin-bottles::after {
@@ -1369,6 +1518,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e0c0\e0c0";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-book-open-lines::after {
+  content: "\e753\e753";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-book-open-reader::after {
   content: "\f5da\f5da";
   opacity: 0.4;
@@ -1389,6 +1542,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f6b8\f6b8";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-book-spine::after {
+  content: "\e754\e754";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-book-tanakh::after {
   content: "\f827\f827";
   opacity: 0.4;
@@ -1399,6 +1556,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-bookmark::after {
   content: "\f02e\f02e";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-bookmark-plus::after {
+  content: "\e755\e755";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-bookmark-slash::after {
@@ -1553,6 +1714,22 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f187\f187";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-box-arrow-down::after {
+  content: "\e794\e794";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-box-arrow-down-arrow-up::after {
+  content: "\e795\e795";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-box-arrow-down-magnifying-glass::after {
+  content: "\e796\e796";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-box-arrow-up::after {
+  content: "\e827\e827";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-box-ballot::after {
   content: "\f735\f735";
   opacity: 0.4;
@@ -1571,6 +1748,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-box-heart::after {
   content: "\f49d\f49d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-box-isometric::after {
+  content: "\e797\e797";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-box-isometric-tape::after {
+  content: "\e798\e798";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-box-magnifying-glass::after {
+  content: "\e828\e828";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-box-open::after {
@@ -1599,6 +1788,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-boxing-glove::after {
   content: "\f438\f438";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-bra::after {
+  content: "\e6cf\e6cf";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-bracket-curly::after {
@@ -1715,6 +1908,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-briefcase-medical::after {
   content: "\f469\f469";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-briefs::after {
+  content: "\e6d0\e6d0";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-brightness::after {
@@ -1909,8 +2106,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5dd\f5dd";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-bus-side::after {
+  content: "\e81d\e81d";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-bus-simple::after {
   content: "\f55e\f55e";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-bus-stop::after {
+  content: "\e81e\e81e";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-business-time::after {
@@ -1919,6 +2124,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-butter::after {
   content: "\e3e4\e3e4";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-butterfly::after {
+  content: "\e811\e811";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-c::after {
@@ -2073,6 +2282,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f8ac\f8ac";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-camera-circle-ellipsis::after {
+  content: "\e766\e766";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-camera-clock::after {
+  content: "\e767\e767";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-camera-movie::after {
   content: "\f8a9\f8a9";
   opacity: 0.4;
@@ -2091,6 +2308,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-camera-security::after {
   content: "\f8fe\f8fe";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-camera-shutter::after {
+  content: "\e768\e768";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-camera-slash::after {
@@ -2149,6 +2370,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e642\e642";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-capsule::after {
+  content: "\e75a\e75a";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-capsules::after {
   content: "\f46b\f46b";
   opacity: 0.4;
@@ -2189,6 +2414,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5e2\f5e2";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-car-key::after {
+  content: "\e7c0\e7c0";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-car-mirrors::after {
   content: "\e343\e343";
   opacity: 0.4;
@@ -2207,6 +2436,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-car-side-bolt::after {
   content: "\e344\e344";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-car-siren::after {
+  content: "\e7c1\e7c1";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-car-siren-on::after {
+  content: "\e7c2\e7c2";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-car-tilt::after {
@@ -2259,6 +2496,22 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-caret-down::after {
   content: "\f0d7\f0d7";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-caret-large-down::after {
+  content: "\e82c\e82c";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-caret-large-left::after {
+  content: "\e82d\e82d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-caret-large-right::after {
+  content: "\e82e\e82e";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-caret-large-up::after {
+  content: "\e82f\e82f";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-caret-left::after {
@@ -2573,6 +2826,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f7f0\f7f0";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-chemex::after {
+  content: "\e830\e830";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-cherries::after {
   content: "\e0ec\e0ec";
   opacity: 0.4;
@@ -2797,8 +3054,28 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e0fc\e0fc";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-austral::after {
+  content: "\e71b\e71b";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-australian-dollar::after {
+  content: "\e730\e730";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-b::after {
   content: "\e0fd\e0fd";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-baht::after {
+  content: "\e72d\e72d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-bangladeshi-taka::after {
+  content: "\e701\e701";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-bitcoin::after {
+  content: "\e737\e737";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-bolt::after {
@@ -2811,6 +3088,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-circle-bookmark::after {
   content: "\e100\e100";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-brazilian-real::after {
+  content: "\e6eb\e6eb";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-c::after {
@@ -2841,6 +3122,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f331\f331";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-cedi::after {
+  content: "\e742\e742";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-cent::after {
+  content: "\e72a\e72a";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-check::after {
   content: "\f058\f058";
   opacity: 0.4;
@@ -2861,8 +3150,28 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f139\f139";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-chf::after {
+  content: "\e72c\e72c";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-colon::after {
+  content: "\e6fc\e6fc";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-cruzeiro::after {
+  content: "\e722\e722";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-currency::after {
+  content: "\e6ee\e6ee";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-d::after {
   content: "\e104\e104";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-danish-krone::after {
+  content: "\e746\e746";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-dashed::after {
@@ -2879,6 +3188,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-circle-dollar-to-slot::after {
   content: "\f4b9\f4b9";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-dong::after {
+  content: "\e723\e723";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-dot::after {
@@ -2913,8 +3226,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e10c\e10c";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-equals::after {
+  content: "\e6b1\e6b1";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-euro::after {
   content: "\e5ce\e5ce";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-eurozone::after {
+  content: "\e745\e745";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-exclamation::after {
@@ -2929,12 +3250,24 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e10e\e10e";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-florin::after {
+  content: "\e6e4\e6e4";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-franc::after {
+  content: "\e721\e721";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-g::after {
   content: "\e10f\e10f";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-gf::after {
   content: "\e67f\e67f";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-guarani::after {
+  content: "\e73b\e73b";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-h::after {
@@ -2945,16 +3278,36 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e110\e110";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-half-horizontal::after {
+  content: "\e80c\e80c";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-half-stroke::after {
   content: "\f042\f042";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-half-stroke-horizontal::after {
+  content: "\e80d\e80d";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-heart::after {
   content: "\f4c7\f4c7";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-house::after {
+  content: "\e6c8\e6c8";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-hryvnia::after {
+  content: "\e6ef\e6ef";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-i::after {
   content: "\e111\e111";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-indian-rupee::after {
+  content: "\e734\e734";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-info::after {
@@ -2969,12 +3322,28 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e113\e113";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-kip::after {
+  content: "\e6fd\e6fd";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-l::after {
   content: "\e114\e114";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-lari::after {
+  content: "\e71d\e71d";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-left::after {
   content: "\f359\f359";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-lira::after {
+  content: "\e6f6\e6f6";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-litecoin::after {
+  content: "\e6f4\e6f4";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-location-arrow::after {
@@ -2985,6 +3354,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e115\e115";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-malaysian-ringgit::after {
+  content: "\e6f9\e6f9";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-manat::after {
+  content: "\e6fb\e6fb";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-microphone::after {
   content: "\e116\e116";
   opacity: 0.4;
@@ -2993,16 +3370,32 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e117\e117";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-mill::after {
+  content: "\e702\e702";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-minus::after {
   content: "\f056\f056";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-moon::after {
+  content: "\e7e0\e7e0";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-n::after {
   content: "\e118\e118";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-naira::after {
+  content: "\e749\e749";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-nodes::after {
   content: "\e4e2\e4e2";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-norwegian-krone::after {
+  content: "\e738\e738";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-notch::after {
@@ -3025,6 +3418,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f28b\f28b";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-peruvian-soles::after {
+  content: "\e6f3\e6f3";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-peseta::after {
+  content: "\e741\e741";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-peso::after {
+  content: "\e6ff\e6ff";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-phone::after {
   content: "\e11b\e11b";
   opacity: 0.4;
@@ -3043,6 +3448,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-circle-plus::after {
   content: "\f055\f055";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-polish-zloty::after {
+  content: "\e700\e700";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-q::after {
@@ -3073,12 +3482,36 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f7ba\f7ba";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-renminbi::after {
+  content: "\e6e9\e6e9";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-right::after {
   content: "\f35a\f35a";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-ruble::after {
+  content: "\e6e5\e6e5";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-rupee::after {
+  content: "\e714\e714";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-rupiah::after {
+  content: "\e706\e706";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-s::after {
   content: "\e121\e121";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-share-nodes::after {
+  content: "\e6db\e6db";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-shekel::after {
+  content: "\e703\e703";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-small::after {
@@ -3109,8 +3542,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f28d\f28d";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-swedish-krona::after {
+  content: "\e743\e743";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-t::after {
   content: "\e124\e124";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-tenge::after {
+  content: "\e725\e725";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-three-quarters::after {
@@ -3123,6 +3564,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-circle-trash::after {
   content: "\e126\e126";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-tugrik::after {
+  content: "\e711\e711";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-turkish-lira::after {
+  content: "\e739\e739";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-u::after {
@@ -3143,6 +3592,42 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-circle-user::after {
   content: "\f2bd\f2bd";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-user-circle-check::after {
+  content: "\e79f\e79f";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-user-circle-exclamation::after {
+  content: "\e7a0\e7a0";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-user-circle-minus::after {
+  content: "\e7a1\e7a1";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-user-circle-moon::after {
+  content: "\e7a2\e7a2";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-user-circle-plus::after {
+  content: "\e7a3\e7a3";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-user-circle-question::after {
+  content: "\e7a4\e7a4";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-user-circle-user::after {
+  content: "\e7a5\e7a5";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-user-circle-xmark::after {
+  content: "\e7a6\e7a6";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circle-user-clock::after {
+  content: "\e7a7\e7a7";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circle-v::after {
@@ -3169,6 +3654,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e67e\e67e";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-circle-won::after {
+  content: "\e6ec\e6ec";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-circle-x::after {
   content: "\e12e\e12e";
   opacity: 0.4;
@@ -3187,6 +3676,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-circle-z::after {
   content: "\e130\e130";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-circleapore-dollar::after {
+  content: "\e71e\e71e";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-circles-overlap::after {
@@ -3231,6 +3724,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-clipboard-check::after {
   content: "\f46c\f46c";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-clipboard-clock::after {
+  content: "\e756\e756";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-clipboard-exclamation::after {
+  content: "\e757\e757";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-clipboard-list::after {
@@ -3363,6 +3864,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-clone::after {
   content: "\f24d\f24d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-clone-plus::after {
+  content: "\e74c\e74c";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-closed-captioning::after {
@@ -3665,6 +4170,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f651\f651";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-comment-dot::after {
+  content: "\e6dc\e6dc";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-comment-dots::after {
   content: "\f4ad\f4ad";
   opacity: 0.4;
@@ -3741,6 +4250,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e14d\e14d";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-comment-waveform::after {
+  content: "\e6dd\e6dd";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-comment-xmark::after {
   content: "\f4b5\f4b5";
   opacity: 0.4;
@@ -3795,6 +4308,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-computer-mouse::after {
   content: "\f8cc\f8cc";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-computer-mouse-button-left::after {
+  content: "\e7cd\e7cd";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-computer-mouse-button-right::after {
+  content: "\e7ce\e7ce";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-computer-mouse-scrollwheel::after {
@@ -3981,6 +4502,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f44a\f44a";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-currency-sign::after {
+  content: "\e72b\e72b";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-custard::after {
   content: "\e403\e403";
   opacity: 0.4;
@@ -3991,6 +4516,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-dagger::after {
   content: "\f6cb\f6cb";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-danish-krone-sign::after {
+  content: "\e720\e720";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-dash::after {
@@ -4109,6 +4638,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e162\e162";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-dialpad::after {
+  content: "\e7cc\e7cc";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-diamond::after {
   content: "\f219\f219";
   opacity: 0.4;
@@ -4191,6 +4724,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-diploma::after {
   content: "\f5ea\f5ea";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-direction-left-right::after {
+  content: "\e6be\e6be";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-direction-up-down::after {
+  content: "\e6bf\e6bf";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-disc-drive::after {
@@ -4297,6 +4838,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f52b\f52b";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-dot::after {
+  content: "\e7d1\e7d1";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-dove::after {
   content: "\f4ba\f4ba";
   opacity: 0.4;
@@ -4329,6 +4874,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f309\f309";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-down-long-to-line::after {
+  content: "\e6c0\e6c0";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-down-right::after {
   content: "\e16b\e16b";
   opacity: 0.4;
@@ -4343,6 +4892,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-down-to-line::after {
   content: "\f34a\f34a";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-down-up::after {
+  content: "\e6c1\e6c1";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-download::after {
@@ -4369,6 +4922,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f792\f792";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-dress::after {
+  content: "\e6d1\e6d1";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-drone::after {
   content: "\f85f\f85f";
   opacity: 0.4;
@@ -4387,6 +4944,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-droplet-percent::after {
   content: "\f750\f750";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-droplet-plus::after {
+  content: "\e800\e800";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-droplet-slash::after {
@@ -4445,6 +5006,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5f0\f5f0";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-ear-circle-checkmark::after {
+  content: "\e75b\e75b";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-ear-deaf::after {
   content: "\f2a4\f2a4";
   opacity: 0.4;
@@ -4455,6 +5020,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-ear-muffs::after {
   content: "\f795\f795";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-ear-triangle-exclamation::after {
+  content: "\e75c\e75c";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-ear-waveform::after {
+  content: "\e75d\e75d";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-earth-africa::after {
@@ -4541,6 +5114,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e4e8\e4e8";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-envelope-circle-user::after {
+  content: "\e6de\e6de";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-envelope-dot::after {
   content: "\e16f\e16f";
   opacity: 0.4;
@@ -4555,6 +5132,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-envelope-open-text::after {
   content: "\f658\f658";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-envelope-ribbon::after {
+  content: "\e829\e829";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-envelopes::after {
@@ -4583,6 +5164,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-euro-sign::after {
   content: "\f153\f153";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-eurozone-sign::after {
+  content: "\e740\e740";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-excavator::after {
@@ -4953,6 +5538,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e38b\e38b";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-face-shaking::after {
+  content: "\e79c\e79c";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-face-shaking-horizontal::after {
+  content: "\e79d\e79d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-face-shaking-vertical::after {
+  content: "\e79e\e79e";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-face-shush::after {
   content: "\e38c\e38c";
   opacity: 0.4;
@@ -5157,6 +5754,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f15b\f15b";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-file-aiff::after {
+  content: "\e7fb\e7fb";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-file-arrow-down::after {
   content: "\f56d\f56d";
   opacity: 0.4;
@@ -5169,8 +5770,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f1c7\f1c7";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-file-ban::after {
+  content: "\e758\e758";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-file-binary::after {
   content: "\e175\e175";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-file-brackets-curly::after {
+  content: "\e804\e804";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-file-cad::after {
@@ -5309,6 +5918,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f477\f477";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-file-midi::after {
+  content: "\e805\e805";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-file-minus::after {
   content: "\f318\f318";
   opacity: 0.4;
@@ -5327,6 +5940,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-file-music::after {
   content: "\f8b6\f8b6";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-file-odf::after {
+  content: "\e7fc\e7fc";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-file-pdf::after {
@@ -5381,6 +5998,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e64b\e64b";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-file-tex::after {
+  content: "\e7fd\e7fd";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-file-user::after {
   content: "\f65c\f65c";
   opacity: 0.4;
@@ -5391,6 +6012,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-file-video::after {
   content: "\f1c8\f1c8";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-file-wav::after {
+  content: "\e7fe\e7fe";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-file-waveform::after {
@@ -5445,12 +6070,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f8b7\f8b7";
   opacity: 0.4;
 }
-.fa-sharp-duotone.fa-light.fa-film-simple::after {
-  content: "\f3a0\f3a0";
+.fa-sharp-duotone.fa-light.fa-film-music::after {
+  content: "\e769\e769";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-film-slash::after {
   content: "\e179\e179";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-film-stack::after {
+  content: "\e76b\e76b";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-films::after {
@@ -5649,6 +6278,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e053\e053";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-folder-arrow-left::after {
+  content: "\e7d2\e7d2";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-folder-arrow-right::after {
+  content: "\e7d3\e7d3";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-folder-arrow-up::after {
   content: "\e054\e054";
   opacity: 0.4;
@@ -5735,6 +6372,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-font-case::after {
   content: "\f866\f866";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-foot-wing::after {
+  content: "\e834\e834";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-football::after {
@@ -5841,6 +6482,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e00a\e00a";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-garage-empty::after {
+  content: "\e6c9\e6c9";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-garage-open::after {
   content: "\e00b\e00b";
   opacity: 0.4;
@@ -5851,6 +6496,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-gas-pump::after {
   content: "\f52f\f52f";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-gas-pump-left::after {
+  content: "\e778\e778";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-gas-pump-right::after {
+  content: "\e779\e779";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-gas-pump-slash::after {
@@ -6073,6 +6726,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e196\e196";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-grid-2-minus::after {
+  content: "\e6aa\e6aa";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-grid-2-plus::after {
   content: "\e197\e197";
   opacity: 0.4;
@@ -6089,16 +6746,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e3ad\e3ad";
   opacity: 0.4;
 }
-.fa-sharp-duotone.fa-light.fa-grid-horizontal::after {
-  content: "\e307\e307";
-  opacity: 0.4;
-}
 .fa-sharp-duotone.fa-light.fa-grid-round::after {
   content: "\e5da\e5da";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-grid-round-2::after {
   content: "\e5db\e5db";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-grid-round-2-minus::after {
+  content: "\e6ab\e6ab";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-grid-round-2-plus::after {
@@ -6317,6 +6974,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e1a4\e1a4";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-hand-holding-star::after {
+  content: "\e801\e801";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-hand-horns::after {
   content: "\e1a9\e1a9";
   opacity: 0.4;
@@ -6363,6 +7024,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-hand-scissors::after {
   content: "\f257\f257";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-hand-shaka::after {
+  content: "\e831\e831";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-hand-sparkles::after {
@@ -6437,14 +7102,6 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f4c4\f4c4";
   opacity: 0.4;
 }
-.fa-sharp-duotone.fa-light.fa-handshake-simple::after {
-  content: "\f4c6\f4c6";
-  opacity: 0.4;
-}
-.fa-sharp-duotone.fa-light.fa-handshake-simple-slash::after {
-  content: "\e05f\e05f";
-  opacity: 0.4;
-}
 .fa-sharp-duotone.fa-light.fa-handshake-slash::after {
   content: "\e060\e060";
   opacity: 0.4;
@@ -6505,6 +7162,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f808\f808";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-head-side-circuit::after {
+  content: "\e75e\e75e";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-head-side-cough::after {
   content: "\e061\e061";
   opacity: 0.4;
@@ -6537,6 +7198,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f809\f809";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-head-side-speak::after {
+  content: "\e75f\e75f";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-head-side-virus::after {
   content: "\e064\e064";
   opacity: 0.4;
@@ -6549,8 +7214,8 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f025\f025";
   opacity: 0.4;
 }
-.fa-sharp-duotone.fa-light.fa-headphones-simple::after {
-  content: "\f58f\f58f";
+.fa-sharp-duotone.fa-light.fa-headphones-slash::after {
+  content: "\e77c\e77c";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-headset::after {
@@ -6601,6 +7266,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f21e\f21e";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-heart-slash::after {
+  content: "\e78e\e78e";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-hearts::after {
+  content: "\e78f\e78f";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-heat::after {
   content: "\e00c\e00c";
   opacity: 0.4;
@@ -6637,6 +7310,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e1ad\e1ad";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-hexagon-equals::after {
+  content: "\e6b2\e6b2";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-hexagon-exclamation::after {
   content: "\e417\e417";
   opacity: 0.4;
@@ -6663,10 +7340,6 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-hexagon-vertical-nft::after {
   content: "\e505\e505";
-  opacity: 0.4;
-}
-.fa-sharp-duotone.fa-light.fa-hexagon-vertical-nft-slanted::after {
-  content: "\e506\e506";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-hexagon-xmark::after {
@@ -6705,6 +7378,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f453\f453";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-hockey-stick::after {
+  content: "\e7e6\e7e6";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-hockey-stick-puck::after {
   content: "\e3ae\e3ae";
   opacity: 0.4;
@@ -6739,6 +7416,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-horse-saddle::after {
   content: "\f8c3\f8c3";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-horseshoe::after {
+  content: "\e81a\e81a";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-hose::after {
@@ -6929,6 +7610,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e1b4\e1b4";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-house-unlock::after {
+  content: "\e6ca\e6ca";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-house-user::after {
   content: "\e1b0\e1b0";
   opacity: 0.4;
@@ -7005,8 +7690,28 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f03e\f03e";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-image-circle-arrow-down::after {
+  content: "\e76c\e76c";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-image-circle-check::after {
+  content: "\e76d\e76d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-image-circle-plus::after {
+  content: "\e76e\e76e";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-image-circle-xmark::after {
+  content: "\e76f\e76f";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-image-landscape::after {
   content: "\e1b5\e1b5";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-image-music::after {
+  content: "\e770\e770";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-image-polaroid::after {
@@ -7023,6 +7728,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-image-slash::after {
   content: "\e1b7\e1b7";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-image-stack::after {
+  content: "\e771\e771";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-image-user::after {
@@ -7133,6 +7842,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e517\e517";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-jeans::after {
+  content: "\e6d2\e6d2";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-jeans-straight::after {
+  content: "\e6d3\e6d3";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-jedi::after {
   content: "\f669\f669";
   opacity: 0.4;
@@ -7179,6 +7896,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-kerning::after {
   content: "\f86f\f86f";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-kettlebell::after {
+  content: "\e832\e832";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-key::after {
@@ -7397,6 +8118,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e66c\e66c";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-left-from-dotted-line::after {
+  content: "\e6c2\e6c2";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-left-from-line::after {
   content: "\f348\f348";
   opacity: 0.4;
@@ -7415,6 +8140,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-left-to-bracket::after {
   content: "\e66d\e66d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-left-to-dotted-line::after {
+  content: "\e6c3\e6c3";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-left-to-line::after {
@@ -7605,6 +8334,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f124\f124";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-location-arrow-slash::after {
+  content: "\e77a\e77a";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-location-arrow-up::after {
   content: "\e63a\e63a";
   opacity: 0.4;
@@ -7717,6 +8450,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e067\e067";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-lychee::after {
+  content: "\e824\e824";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-m::after {
   content: "\4d\4d";
   opacity: 0.4;
@@ -7779,6 +8516,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-mailbox-flag-up::after {
   content: "\e5bb\e5bb";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-mailbox-open-empty::after {
+  content: "\e821\e821";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-mailbox-open-letter::after {
+  content: "\e823\e823";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-malaysian-ringgit-sign::after {
+  content: "\e6fa\e6fa";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-manat-sign::after {
@@ -7973,6 +8722,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f650\f650";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-message-dot::after {
+  content: "\e6df\e6df";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-message-dots::after {
   content: "\f4a3\f4a3";
   opacity: 0.4;
@@ -8045,6 +8798,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e1e6\e1e6";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-message-waveform::after {
+  content: "\e6e0\e6e0";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-message-xmark::after {
   content: "\f4ab\f4ab";
   opacity: 0.4;
@@ -8093,12 +8850,24 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f130\f130";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-microphone-circle-plus::after {
+  content: "\e77d\e77d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-microphone-circle-xmark::after {
+  content: "\e77e\e77e";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-microphone-lines::after {
   content: "\f3c9\f3c9";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-microphone-lines-slash::after {
   content: "\f539\f539";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-microphone-signal-meter::after {
+  content: "\e760\e760";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-microphone-slash::after {
@@ -8115,6 +8884,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-microwave::after {
   content: "\e01b\e01b";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-midi::after {
+  content: "\e806\e806";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-mill-sign::after {
@@ -8141,6 +8914,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f3ce\f3ce";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-mobile-arrow-down::after {
+  content: "\e74b\e74b";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-mobile-button::after {
   content: "\f10b\f10b";
   opacity: 0.4;
@@ -8151,6 +8928,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-mobile-retro::after {
   content: "\e527\e527";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-mobile-rotate::after {
+  content: "\e813\e813";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-mobile-rotate-reverse::after {
+  content: "\e814\e814";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-mobile-screen::after {
@@ -8167,6 +8952,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-mobile-signal-out::after {
   content: "\e1f0\e1f0";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-mobile-slash::after {
+  content: "\e815\e815";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-mobile-vibrate::after {
+  content: "\e816\e816";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-mobile-vibrate-slash::after {
+  content: "\e817\e817";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-money-bill::after {
@@ -8259,6 +9056,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-moon-over-sun::after {
   content: "\f74a\f74a";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-moon-star::after {
+  content: "\e7c9\e7c9";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-moon-stars::after {
@@ -8429,6 +9230,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e1fd\e1fd";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-non-binary::after {
+  content: "\e807\e807";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-norwegian-krone-sign::after {
+  content: "\e6e8\e6e8";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-nose::after {
   content: "\e5bd\e5bd";
   opacity: 0.4;
@@ -8463,6 +9272,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-notes-medical::after {
   content: "\f481\f481";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-notes-sticky::after {
+  content: "\e759\e759";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-o::after {
@@ -8533,6 +9346,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e203\e203";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-octagon-equals::after {
+  content: "\e6b3\e6b3";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-octagon-exclamation::after {
   content: "\e204\e204";
   opacity: 0.4;
@@ -8587,6 +9404,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-onion::after {
   content: "\e427\e427";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-open-captioning::after {
+  content: "\e77f\e77f";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-option::after {
@@ -8649,8 +9470,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5a9\f5a9";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-paintbrush-fine-slash::after {
+  content: "\e74d\e74d";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-paintbrush-pencil::after {
   content: "\e206\e206";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-paintbrush-slash::after {
+  content: "\e74e\e74e";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-palette::after {
@@ -8691,6 +9520,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-panorama::after {
   content: "\e209\e209";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-panties::after {
+  content: "\e6d4\e6d4";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-pants::after {
+  content: "\e6d5\e6d5";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-pants-straight::after {
+  content: "\e6d6\e6d6";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-paper-plane::after {
@@ -8849,12 +9690,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f303\f303";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-pencil-line::after {
+  content: "\e74f\e74f";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-pencil-mechanical::after {
   content: "\e5ca\e5ca";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-pencil-slash::after {
   content: "\e215\e215";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-pentagon::after {
+  content: "\e790\e790";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-people::after {
@@ -8929,12 +9778,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f183\f183";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-person-arms-raised::after {
+  content: "\e783\e783";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-person-arrow-down-to-line::after {
   content: "\e538\e538";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-person-arrow-up-from-line::after {
   content: "\e539\e539";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-person-basketball::after {
+  content: "\e784\e784";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-person-biking::after {
@@ -8963,6 +9820,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-person-carry-box::after {
   content: "\f4cf\f4cf";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-person-carry-empty::after {
+  content: "\e785\e785";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-person-chalkboard::after {
@@ -9045,6 +9906,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e023\e023";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-person-golfing::after {
+  content: "\e786\e786";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-person-half-dress::after {
   content: "\e548\e548";
   opacity: 0.4;
@@ -9055,6 +9920,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-person-hiking::after {
   content: "\f6ec\f6ec";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-person-limbs-wide::after {
+  content: "\e787\e787";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-person-meditating::after {
+  content: "\e7e1\e7e1";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-person-military-pointing::after {
@@ -9105,6 +9978,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e21f\e21f";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-person-seat-window::after {
+  content: "\e788\e788";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-person-shelter::after {
   content: "\e54f\e54f";
   opacity: 0.4;
@@ -9149,8 +10026,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f7d1\f7d1";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-person-soccer::after {
+  content: "\e789\e789";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-person-swimming::after {
   content: "\f5c4\f5c4";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-person-swimming-pool::after {
+  content: "\e78a\e78a";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-person-swimming-water::after {
+  content: "\e78b\e78b";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-person-through-window::after {
@@ -9189,6 +10078,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f29d\f29d";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-person-water-arms-raised::after {
+  content: "\e78c\e78c";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-person-waving::after {
+  content: "\e78d\e78d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-peruvian-soles-sign::after {
+  content: "\e705\e705";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-peseta-sign::after {
   content: "\e221\e221";
   opacity: 0.4;
@@ -9211,6 +10112,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-phone-arrow-up-right::after {
   content: "\e224\e224";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-phone-connection::after {
+  content: "\e6e1\e6e1";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-phone-flip::after {
@@ -9249,6 +10154,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f2a0\f2a0";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-phone-waveform::after {
+  content: "\e6e2\e6e2";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-phone-xmark::after {
   content: "\e227\e227";
   opacity: 0.4;
@@ -9279,6 +10188,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-pickleball::after {
   content: "\e435\e435";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-picture-in-picture::after {
+  content: "\e80b\e80b";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-pie::after {
@@ -9373,6 +10286,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f3de\f3de";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-plane-flying::after {
+  content: "\e7bb\e7bb";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-plane-landing-gear::after {
+  content: "\e7bc\e7bc";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-plane-lock::after {
   content: "\e558\e558";
   opacity: 0.4;
@@ -9419,6 +10340,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-play::after {
   content: "\f04b\f04b";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-play-flip::after {
+  content: "\e780\e780";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-play-pause::after {
@@ -9481,6 +10406,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e021\e021";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-polish-zloty-sign::after {
+  content: "\e70b\e70b";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-poll-people::after {
   content: "\f759\f759";
   opacity: 0.4;
@@ -9511,6 +10440,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-popsicle::after {
   content: "\e43e\e43e";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-postage-stamp::after {
+  content: "\e6e3\e6e3";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-pot-food::after {
@@ -9569,6 +10502,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e442\e442";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-pump-impeller::after {
+  content: "\e835\e835";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-pump-medical::after {
   content: "\e06a\e06a";
   opacity: 0.4;
@@ -9599,6 +10536,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-qrcode::after {
   content: "\f029\f029";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-qrcode-read::after {
+  content: "\e799\e799";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-question::after {
@@ -9657,6 +10598,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f75b\f75b";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-rainbow-half::after {
+  content: "\e7ca\e7ca";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-raindrops::after {
   content: "\f75c\f75c";
   opacity: 0.4;
@@ -9689,6 +10634,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f2fa\f2fa";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-rectangle-4k::after {
+  content: "\e772\e772";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-rectangle-ad::after {
   content: "\f641\f641";
   opacity: 0.4;
@@ -9697,8 +10646,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f463\f463";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-rectangle-beta::after {
+  content: "\e808\e808";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-rectangle-code::after {
   content: "\e322\e322";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-rectangle-high-dynamic-range::after {
+  content: "\e773\e773";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-rectangle-history::after {
@@ -9717,8 +10674,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f022\f022";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-rectangle-minus::after {
+  content: "\e6b4\e6b4";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-rectangle-plus::after {
+  content: "\e6b5\e6b5";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-rectangle-pro::after {
   content: "\e235\e235";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-rectangle-tall::after {
+  content: "\e791\e791";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-rectangle-terminal::after {
@@ -9731,6 +10700,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-rectangle-vertical-history::after {
   content: "\e237\e237";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-rectangle-video-on-demand::after {
+  content: "\e774\e774";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-rectangle-wide::after {
@@ -9771,6 +10744,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-registered::after {
   content: "\f25d\f25d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-renminbi-sign::after {
+  content: "\e73c\e73c";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-repeat::after {
@@ -9825,6 +10802,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f2f5\f2f5";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-right-from-dotted-line::after {
+  content: "\e6c4\e6c4";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-right-from-line::after {
   content: "\f347\f347";
   opacity: 0.4;
@@ -9847,6 +10828,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-right-to-bracket::after {
   content: "\f2f6\f2f6";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-right-to-dotted-line::after {
+  content: "\e6c5\e6c5";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-right-to-line::after {
@@ -9911,6 +10896,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-rocket-launch::after {
   content: "\e027\e027";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-rocket-vertical::after {
+  content: "\e7bd\e7bd";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-roller-coaster::after {
@@ -10121,8 +11110,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e56f\e56f";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-school-unlock::after {
+  content: "\e6cb\e6cb";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-scissors::after {
   content: "\f0c4\f0c4";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-scooter::after {
+  content: "\e7c3\e7c3";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-screen-users::after {
@@ -10185,8 +11182,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e243\e243";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-seat::after {
+  content: "\e764\e764";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-seat-airline::after {
   content: "\e244\e244";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-seat-airline-window::after {
+  content: "\e7be\e7be";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-seats::after {
+  content: "\e765\e765";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-section::after {
@@ -10227,6 +11236,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-sensor-triangle-exclamation::after {
   content: "\e029\e029";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-septagon::after {
+  content: "\e820\e820";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-server::after {
@@ -10325,6 +11338,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e24b\e24b";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-shield-user::after {
+  content: "\e809\e809";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-shield-virus::after {
   content: "\e06c\e06c";
   opacity: 0.4;
@@ -10337,8 +11354,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f21a\f21a";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-ship-large::after {
+  content: "\e810\e810";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-shirt::after {
   content: "\f553\f553";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-shirt-jersey::after {
+  content: "\e6d7\e6d7";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-shirt-long-sleeve::after {
@@ -10357,6 +11382,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f821\f821";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-shoe::after {
+  content: "\e6d8\e6d8";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-shoe-prints::after {
   content: "\f54b\f54b";
   opacity: 0.4;
@@ -10365,12 +11394,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f54f\f54f";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-shop-24::after {
+  content: "\e79a\e79a";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-shop-lock::after {
   content: "\e4a5\e4a5";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-shop-slash::after {
   content: "\e070\e070";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-shorts::after {
+  content: "\e6d9\e6d9";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-shovel::after {
@@ -10407,6 +11444,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-shuttle-space::after {
   content: "\f197\f197";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-shuttle-space-vertical::after {
+  content: "\e7bf\e7bf";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-shuttlecock::after {
@@ -10497,6 +11538,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f68c\f68c";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-signapore-dollar-sign::after {
+  content: "\e72e\e72e";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-signature::after {
   content: "\f5b7\f5b7";
   opacity: 0.4;
@@ -10519,6 +11564,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-sim-cards::after {
   content: "\e251\e251";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-single-quote-left::after {
+  content: "\e81b\e81b";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-single-quote-right::after {
+  content: "\e81c\e81c";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-sink::after {
@@ -10585,6 +11638,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e252\e252";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-slider-circle::after {
+  content: "\e750\e750";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-sliders::after {
   content: "\f1de\f1de";
   opacity: 0.4;
@@ -10617,6 +11674,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f716\f716";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-sneaker::after {
+  content: "\e6da\e6da";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-sneaker-running::after {
+  content: "\e819\e819";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-snooze::after {
   content: "\f880\f880";
   opacity: 0.4;
@@ -10643,6 +11708,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-snowman-head::after {
   content: "\f79b\f79b";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-snowmobile-blank::after {
+  content: "\e7c4\e7c4";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-snowplow::after {
@@ -10733,6 +11802,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f719\f719";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-spine::after {
+  content: "\e761\e761";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-spinner::after {
   content: "\f110\f110";
   opacity: 0.4;
@@ -10743,6 +11816,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-spinner-third::after {
   content: "\f3f4\f3f4";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-spiral::after {
+  content: "\e80a\e80a";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-split::after {
@@ -10865,16 +11942,40 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f14c\f14c";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-austral::after {
+  content: "\e726\e726";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-australian-dollar::after {
+  content: "\e718\e718";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-b::after {
   content: "\e264\e264";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-baht::after {
+  content: "\e719\e719";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-bangladeshi-taka::after {
+  content: "\e744\e744";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-binary::after {
   content: "\e69b\e69b";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-bitcoin::after {
+  content: "\e6f2\e6f2";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-bolt::after {
   content: "\e265\e265";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-brazilian-real::after {
+  content: "\e6f1\e6f1";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-c::after {
@@ -10897,6 +11998,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f151\f151";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-cedi::after {
+  content: "\e729\e729";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-cent::after {
+  content: "\e6f0\e6f0";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-check::after {
   content: "\f14a\f14a";
   opacity: 0.4;
@@ -10917,12 +12026,32 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f32c\f32c";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-chf::after {
+  content: "\e6e6\e6e6";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-code::after {
   content: "\e267\e267";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-colon::after {
+  content: "\e73a\e73a";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-cruzeiro::after {
+  content: "\e6ed\e6ed";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-currency::after {
+  content: "\e70c\e70c";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-d::after {
   content: "\e268\e268";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-danish-krone::after {
+  content: "\e747\e747";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-dashed::after {
@@ -10939,6 +12068,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-square-dollar::after {
   content: "\f2e9\f2e9";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-dong::after {
+  content: "\e70f\e70f";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-down::after {
@@ -10969,6 +12102,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f199\f199";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-equals::after {
+  content: "\e6b6\e6b6";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-euro::after {
+  content: "\e732\e732";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-eurozone::after {
+  content: "\e727\e727";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-exclamation::after {
   content: "\f321\f321";
   opacity: 0.4;
@@ -10977,8 +12122,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e270\e270";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-florin::after {
+  content: "\e717\e717";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-fragile::after {
   content: "\f49b\f49b";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-franc::after {
+  content: "\e72f\e72f";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-full::after {
@@ -10989,16 +12142,44 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e271\e271";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-guarani::after {
+  content: "\e70e\e70e";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-h::after {
   content: "\f0fd\f0fd";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-half::after {
+  content: "\e792\e792";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-half-horizontal::after {
+  content: "\e80e\e80e";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-half-stroke::after {
+  content: "\e793\e793";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-half-stroke-horizontal::after {
+  content: "\e80f\e80f";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-heart::after {
   content: "\f4c8\f4c8";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-hryvnia::after {
+  content: "\e710\e710";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-i::after {
   content: "\e272\e272";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-indian-rupee::after {
+  content: "\e6f5\e6f5";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-info::after {
@@ -11017,20 +12198,52 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e488\e488";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-kip::after {
+  content: "\e70d\e70d";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-l::after {
   content: "\e275\e275";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-lari::after {
+  content: "\e73f\e73f";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-left::after {
   content: "\f351\f351";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-lira::after {
+  content: "\e6e7\e6e7";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-list::after {
   content: "\e489\e489";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-litecoin::after {
+  content: "\e6f7\e6f7";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-m::after {
   content: "\e276\e276";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-malaysian-ringgit::after {
+  content: "\e748\e748";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-manat::after {
+  content: "\e704\e704";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-microphone::after {
+  content: "\e781\e781";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-mill::after {
+  content: "\e70a\e70a";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-minus::after {
@@ -11041,8 +12254,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e277\e277";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-naira::after {
+  content: "\e708\e708";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-nfi::after {
   content: "\e576\e576";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-norwegian-krone::after {
+  content: "\e707\e707";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-o::after {
@@ -11069,6 +12290,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e577\e577";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-peruvian-soles::after {
+  content: "\e716\e716";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-peseta::after {
+  content: "\e6ea\e6ea";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-peso::after {
+  content: "\e71a\e71a";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-phone::after {
   content: "\f098\f098";
   opacity: 0.4;
@@ -11083,6 +12316,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-square-plus::after {
   content: "\f0fe\f0fe";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-polish-zloty::after {
+  content: "\e736\e736";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-poll-horizontal::after {
@@ -11113,6 +12350,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e27c\e27c";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-renminbi::after {
+  content: "\e73d\e73d";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-right::after {
   content: "\f352\f352";
   opacity: 0.4;
@@ -11133,12 +12374,28 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f143\f143";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-ruble::after {
+  content: "\e6f8\e6f8";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-rupee::after {
+  content: "\e715\e715";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-rupiah::after {
+  content: "\e712\e712";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-s::after {
   content: "\e27d\e27d";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-share-nodes::after {
   content: "\f1e1\f1e1";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-shekel::after {
+  content: "\e735\e735";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-sliders::after {
@@ -11157,8 +12414,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e27f\e27f";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-sterling::after {
+  content: "\e713\e713";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-swedish-krona::after {
+  content: "\e71c\e71c";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-t::after {
   content: "\e280\e280";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-tenge::after {
+  content: "\e731\e731";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-terminal::after {
@@ -11167,6 +12436,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-square-this-way-up::after {
   content: "\f49f\f49f";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-tugrik::after {
+  content: "\e728\e728";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-square-turkish-lira::after {
+  content: "\e71f\e71f";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-square-u::after {
@@ -11201,6 +12478,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e285\e285";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-won::after {
+  content: "\e709\e709";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-x::after {
   content: "\e286\e286";
   opacity: 0.4;
@@ -11213,8 +12494,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e287\e287";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-square-yen::after {
+  content: "\e724\e724";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-square-z::after {
   content: "\e288\e288";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-squareapore-dollar::after {
+  content: "\e733\e733";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-squid::after {
@@ -11225,12 +12514,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f71a\f71a";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-stadium::after {
+  content: "\e6cc\e6cc";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-staff::after {
   content: "\f71b\f71b";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-staff-snake::after {
   content: "\e579\e579";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-stair-car::after {
+  content: "\e7c5\e7c5";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-stairs::after {
@@ -11361,6 +12658,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f54e\f54e";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-store-24::after {
+  content: "\e79b\e79b";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-store-lock::after {
   content: "\e4a6\e4a6";
   opacity: 0.4;
@@ -11473,6 +12774,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5c3\f5c3";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-swedish-krona-sign::after {
+  content: "\e73e\e73e";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-sword::after {
   content: "\f71c\f71c";
   opacity: 0.4;
@@ -11529,6 +12834,22 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e690\e690";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-table-cells-columns::after {
+  content: "\e6ac\e6ac";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-table-cells-header::after {
+  content: "\e6ad\e6ad";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-table-cells-header-lock::after {
+  content: "\e6ae\e6ae";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-table-cells-header-unlock::after {
+  content: "\e6af\e6af";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-table-cells-large::after {
   content: "\f009\f009";
   opacity: 0.4;
@@ -11543,6 +12864,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-table-cells-row-unlock::after {
   content: "\e691\e691";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-table-cells-rows::after {
+  content: "\e6b0\e6b0";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-table-cells-unlock::after {
@@ -11645,6 +12970,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e451\e451";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-tank-recovery::after {
+  content: "\e825\e825";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-tank-water::after {
   content: "\e452\e452";
   opacity: 0.4;
@@ -11721,6 +13050,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f2ca\f2ca";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-temperature-slash::after {
+  content: "\e7cb\e7cb";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-temperature-snow::after {
   content: "\f768\f768";
   opacity: 0.4;
@@ -11759,6 +13092,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-tent-arrows-down::after {
   content: "\e581\e581";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-tent-circus::after {
+  content: "\e6cd\e6cd";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-tent-double-peak::after {
@@ -11815,6 +13152,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-thumbtack::after {
   content: "\f08d\f08d";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-thumbtack-angle::after {
+  content: "\e751\e751";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-thumbtack-angle-slash::after {
+  content: "\e752\e752";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-thumbtack-slash::after {
@@ -11911,14 +13256,6 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-toilet-paper::after {
   content: "\f71e\f71e";
-  opacity: 0.4;
-}
-.fa-sharp-duotone.fa-light.fa-toilet-paper-blank::after {
-  content: "\f71f\f71f";
-  opacity: 0.4;
-}
-.fa-sharp-duotone.fa-light.fa-toilet-paper-blank-under::after {
-  content: "\e29f\e29f";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-toilet-paper-check::after {
@@ -12033,6 +13370,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f238\f238";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-train-stop::after {
+  content: "\e81f\e81f";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-train-subway::after {
   content: "\f239\f239";
   opacity: 0.4;
@@ -12053,12 +13394,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e454\e454";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-transducer::after {
+  content: "\e826\e826";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-transformer-bolt::after {
   content: "\e2a4\e2a4";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-transgender::after {
   content: "\f225\f225";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-transmission::after {
+  content: "\e802\e802";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-transporter::after {
@@ -12233,6 +13582,26 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e588\e588";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-triple-chevrons-down::after {
+  content: "\e7f7\e7f7";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-triple-chevrons-left::after {
+  content: "\e7f8\e7f8";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-triple-chevrons-right::after {
+  content: "\e7f9\e7f9";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-triple-chevrons-up::after {
+  content: "\e7fa\e7fa";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-trombone::after {
+  content: "\e782\e782";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-trophy::after {
   content: "\f091\f091";
   opacity: 0.4;
@@ -12341,6 +13710,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f4dd\f4dd";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-truck-suv::after {
+  content: "\e7c6\e7c6";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-truck-tow::after {
   content: "\e2b8\e2b8";
   opacity: 0.4;
@@ -12433,6 +13806,38 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\55\55";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-u-turn-down-left::after {
+  content: "\e7ef\e7ef";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-u-turn-down-right::after {
+  content: "\e7f0\e7f0";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-u-turn-left-down::after {
+  content: "\e7f1\e7f1";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-u-turn-left-up::after {
+  content: "\e7f2\e7f2";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-u-turn-right-down::after {
+  content: "\e7f3\e7f3";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-u-turn-right-up::after {
+  content: "\e7f4\e7f4";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-u-turn-up-left::after {
+  content: "\e7f5\e7f5";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-u-turn-up-right::after {
+  content: "\e7f6\e7f6";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-ufo::after {
   content: "\e047\e047";
   opacity: 0.4;
@@ -12459,6 +13864,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-unicorn::after {
   content: "\f727\f727";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-unicycle::after {
+  content: "\e7c7\e7c7";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-uniform-martial-arts::after {
@@ -12513,6 +13922,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f30c\f30c";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-up-long-to-line::after {
+  content: "\e6c6\e6c6";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-up-right::after {
   content: "\e2be\e2be";
   opacity: 0.4;
@@ -12557,6 +13970,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f4fb\f4fb";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-user-beard::after {
+  content: "\e7a8\e7a8";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-user-beard-bolt::after {
   content: "\e689\e689";
   opacity: 0.4;
@@ -12573,6 +13990,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e3d2\e3d2";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-user-chef-hair-long::after {
+  content: "\e7a9\e7a9";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-circle-minus::after {
+  content: "\e7aa\e7aa";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-circle-plus::after {
+  content: "\e7ab\e7ab";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-user-clock::after {
   content: "\f4fd\f4fd";
   opacity: 0.4;
@@ -12585,6 +14014,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f6a4\f6a4";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-user-dashed::after {
+  content: "\e7ac\e7ac";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-user-doctor::after {
   content: "\f0f0\f0f0";
   opacity: 0.4;
@@ -12595,6 +14028,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-user-doctor-hair-long::after {
   content: "\e459\e459";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-doctor-hair-mullet::after {
+  content: "\e7ad\e7ad";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-user-doctor-message::after {
@@ -12637,6 +14074,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e45c\e45c";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-user-hat-tie::after {
+  content: "\e7ae\e7ae";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-hat-tie-magnifying-glass::after {
+  content: "\e7af\e7af";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-user-headset::after {
   content: "\f82d\f82d";
   opacity: 0.4;
@@ -12653,12 +14098,8 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f728\f728";
   opacity: 0.4;
 }
-.fa-sharp-duotone.fa-light.fa-user-large::after {
-  content: "\f406\f406";
-  opacity: 0.4;
-}
-.fa-sharp-duotone.fa-light.fa-user-large-slash::after {
-  content: "\f4fa\f4fa";
+.fa-sharp-duotone.fa-light.fa-user-key::after {
+  content: "\e7b0\e7b0";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-user-lock::after {
@@ -12667,6 +14108,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-user-magnifying-glass::after {
   content: "\e5c5\e5c5";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-message::after {
+  content: "\e7b1\e7b1";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-microphone::after {
+  content: "\e7b2\e7b2";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-user-minus::after {
@@ -12701,8 +14150,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e2c0\e2c0";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-user-pilot-hair-long::after {
+  content: "\e7b3\e7b3";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-user-pilot-tie::after {
   content: "\e2c1\e2c1";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-pilot-tie-hair-long::after {
+  content: "\e7b4\e7b4";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-user-plus::after {
@@ -12713,8 +14170,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e333\e333";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-user-police-hair-long::after {
+  content: "\e7b5\e7b5";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-user-police-tie::after {
   content: "\e334\e334";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-police-tie-hair-long::after {
+  content: "\e7b6\e7b6";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-question::after {
+  content: "\e7b7\e7b7";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-user-robot::after {
@@ -12737,6 +14206,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f505\f505";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-user-sith::after {
+  content: "\e7b8\e7b8";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-user-slash::after {
   content: "\f506\f506";
   opacity: 0.4;
@@ -12757,8 +14230,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e460\e460";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-user-tie-hair-mullet::after {
+  content: "\e7b9\e7b9";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-user-unlock::after {
   content: "\e058\e058";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-viewfinder::after {
+  content: "\e775\e775";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-user-visor::after {
@@ -12775,6 +14256,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-user-vneck-hair-long::after {
   content: "\e463\e463";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-user-vneck-hair-mullet::after {
+  content: "\e7ba\e7ba";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-user-xmark::after {
@@ -12849,24 +14334,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f6a6\f6a6";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-van::after {
+  content: "\e7c8\e7c8";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-van-shuttle::after {
   content: "\f5b6\f5b6";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-vault::after {
   content: "\e2c5\e2c5";
-  opacity: 0.4;
-}
-.fa-sharp-duotone.fa-light.fa-vector-circle::after {
-  content: "\e2c6\e2c6";
-  opacity: 0.4;
-}
-.fa-sharp-duotone.fa-light.fa-vector-polygon::after {
-  content: "\e2c7\e2c7";
-  opacity: 0.4;
-}
-.fa-sharp-duotone.fa-light.fa-vector-square::after {
-  content: "\f5cb\f5cb";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-vent-damper::after {
@@ -12901,6 +14378,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e596\e596";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-vial-vertical::after {
+  content: "\e762\e762";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-vial-virus::after {
   content: "\e597\e597";
   opacity: 0.4;
@@ -12921,8 +14402,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e2c9\e2c9";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-video-down-to-line::after {
+  content: "\e776\e776";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-video-plus::after {
   content: "\f4e1\f4e1";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-video-question::after {
+  content: "\e777\e777";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-video-slash::after {
@@ -13083,6 +14572,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 }
 .fa-sharp-duotone.fa-light.fa-water-ladder::after {
   content: "\f5c5\f5c5";
+  opacity: 0.4;
+}
+.fa-sharp-duotone.fa-light.fa-water-temperature::after {
+  content: "\e82a\e82a";
   opacity: 0.4;
 }
 .fa-sharp-duotone.fa-light.fa-watermelon-slice::after {
@@ -13261,6 +14754,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5ce\f5ce";
   opacity: 0.4;
 }
+.fa-sharp-duotone.fa-light.fa-wireless::after {
+  content: "\e7df\e7df";
+  opacity: 0.4;
+}
 .fa-sharp-duotone.fa-light.fa-won-sign::after {
   content: "\f159\f159";
   opacity: 0.4;
@@ -13398,6 +14895,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f2bb";
 }
 
+.fa-aeropress::before {
+  content: "\e82b";
+}
+
 .fa-air-conditioner::before {
   content: "\f8f4";
 }
@@ -13406,12 +14907,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e089";
 }
 
+.fa-airplay-audio::before {
+  content: "\e77b";
+}
+
 .fa-alarm-clock::before {
   content: "\f34e";
 }
 
 .fa-alarm-exclamation::before {
   content: "\f843";
+}
+
+.fa-alarm-minus::before {
+  content: "\e803";
 }
 
 .fa-alarm-plus::before {
@@ -13476,6 +14985,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-align-slash::before {
   content: "\f846";
+}
+
+.fa-almost-equal-to::before {
+  content: "\e818";
 }
 
 .fa-alt::before {
@@ -13642,6 +15155,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f175";
 }
 
+.fa-arrow-down-long-to-line::before {
+  content: "\e6b7";
+}
+
 .fa-arrow-down-right::before {
   content: "\e093";
 }
@@ -13702,12 +15219,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f060";
 }
 
+.fa-arrow-left-arrow-right::before {
+  content: "\e6b8";
+}
+
 .fa-arrow-left-from-arc::before {
   content: "\e615";
 }
 
 .fa-arrow-left-from-bracket::before {
   content: "\e668";
+}
+
+.fa-arrow-left-from-dotted-line::before {
+  content: "\e6b9";
 }
 
 .fa-arrow-left-from-line::before {
@@ -13728,6 +15253,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-arrow-left-to-bracket::before {
   content: "\e669";
+}
+
+.fa-arrow-left-to-dotted-line::before {
+  content: "\e6ba";
 }
 
 .fa-arrow-left-to-line::before {
@@ -13758,6 +15287,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f08b";
 }
 
+.fa-arrow-right-from-dotted-line::before {
+  content: "\e6bb";
+}
+
 .fa-arrow-right-from-line::before {
   content: "\f343";
 }
@@ -13782,6 +15315,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e4b3";
 }
 
+.fa-arrow-right-to-dotted-line::before {
+  content: "\e6bc";
+}
+
 .fa-arrow-right-to-line::before {
   content: "\f340";
 }
@@ -13790,8 +15327,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f0e2";
 }
 
+.fa-arrow-rotate-left-10::before {
+  content: "\e836";
+}
+
 .fa-arrow-rotate-right::before {
   content: "\f01e";
+}
+
+.fa-arrow-rotate-right-10::before {
+  content: "\e837";
 }
 
 .fa-arrow-trend-down::before {
@@ -13832,6 +15377,38 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-arrow-turn-up::before {
   content: "\f148";
+}
+
+.fa-arrow-u-turn-down-left::before {
+  content: "\e7e7";
+}
+
+.fa-arrow-u-turn-down-right::before {
+  content: "\e7e8";
+}
+
+.fa-arrow-u-turn-left-down::before {
+  content: "\e7e9";
+}
+
+.fa-arrow-u-turn-left-up::before {
+  content: "\e7ea";
+}
+
+.fa-arrow-u-turn-right-down::before {
+  content: "\e7eb";
+}
+
+.fa-arrow-u-turn-right-up::before {
+  content: "\e7ec";
+}
+
+.fa-arrow-u-turn-up-left::before {
+  content: "\e7ed";
+}
+
+.fa-arrow-u-turn-up-right::before {
+  content: "\e7ee";
 }
 
 .fa-arrow-up::before {
@@ -13896,6 +15473,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-arrow-up-long::before {
   content: "\f176";
+}
+
+.fa-arrow-up-long-to-line::before {
+  content: "\e6bd";
 }
 
 .fa-arrow-up-right::before {
@@ -14086,6 +15667,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e0a9";
 }
 
+.fa-australian-dollar-sign::before {
+  content: "\e6fe";
+}
+
 .fa-avocado::before {
   content: "\e0aa";
 }
@@ -14214,6 +15799,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f77e";
 }
 
+.fa-ball-yarn::before {
+  content: "\e6ce";
+}
+
 .fa-balloon::before {
   content: "\e2e3";
 }
@@ -14262,6 +15851,30 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f8a3";
 }
 
+.fa-bar-progress::before {
+  content: "\e6a4";
+}
+
+.fa-bar-progress-empty::before {
+  content: "\e6a5";
+}
+
+.fa-bar-progress-full::before {
+  content: "\e6a6";
+}
+
+.fa-bar-progress-half::before {
+  content: "\e6a7";
+}
+
+.fa-bar-progress-quarter::before {
+  content: "\e6a8";
+}
+
+.fa-bar-progress-three-quarters::before {
+  content: "\e6a9";
+}
+
 .fa-barcode::before {
   content: "\f02a";
 }
@@ -14272,6 +15885,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-barcode-scan::before {
   content: "\f465";
+}
+
+.fa-barn::before {
+  content: "\e6c7";
 }
 
 .fa-bars::before {
@@ -14296,6 +15913,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-baseball::before {
   content: "\f433";
+}
+
+.fa-baseball-bat::before {
+  content: "\e7e5";
 }
 
 .fa-baseball-bat-ball::before {
@@ -14456,6 +16077,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-billboard::before {
   content: "\e5cd";
+}
+
+.fa-bin::before {
+  content: "\e763";
 }
 
 .fa-bin-bottles::before {
@@ -14662,6 +16287,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e0c0";
 }
 
+.fa-book-open-lines::before {
+  content: "\e753";
+}
+
 .fa-book-open-reader::before {
   content: "\f5da";
 }
@@ -14682,6 +16311,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f6b8";
 }
 
+.fa-book-spine::before {
+  content: "\e754";
+}
+
 .fa-book-tanakh::before {
   content: "\f827";
 }
@@ -14692,6 +16325,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-bookmark::before {
   content: "\f02e";
+}
+
+.fa-bookmark-plus::before {
+  content: "\e755";
 }
 
 .fa-bookmark-slash::before {
@@ -14846,6 +16483,22 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f187";
 }
 
+.fa-box-arrow-down::before {
+  content: "\e794";
+}
+
+.fa-box-arrow-down-arrow-up::before {
+  content: "\e795";
+}
+
+.fa-box-arrow-down-magnifying-glass::before {
+  content: "\e796";
+}
+
+.fa-box-arrow-up::before {
+  content: "\e827";
+}
+
 .fa-box-ballot::before {
   content: "\f735";
 }
@@ -14864,6 +16517,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-box-heart::before {
   content: "\f49d";
+}
+
+.fa-box-isometric::before {
+  content: "\e797";
+}
+
+.fa-box-isometric-tape::before {
+  content: "\e798";
+}
+
+.fa-box-magnifying-glass::before {
+  content: "\e828";
 }
 
 .fa-box-open::before {
@@ -14892,6 +16557,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-boxing-glove::before {
   content: "\f438";
+}
+
+.fa-bra::before {
+  content: "\e6cf";
 }
 
 .fa-bracket-curly::before {
@@ -15008,6 +16677,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-briefcase-medical::before {
   content: "\f469";
+}
+
+.fa-briefs::before {
+  content: "\e6d0";
 }
 
 .fa-brightness::before {
@@ -15202,8 +16875,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5dd";
 }
 
+.fa-bus-side::before {
+  content: "\e81d";
+}
+
 .fa-bus-simple::before {
   content: "\f55e";
+}
+
+.fa-bus-stop::before {
+  content: "\e81e";
 }
 
 .fa-business-time::before {
@@ -15212,6 +16893,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-butter::before {
   content: "\e3e4";
+}
+
+.fa-butterfly::before {
+  content: "\e811";
 }
 
 .fa-c::before {
@@ -15366,6 +17051,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f8ac";
 }
 
+.fa-camera-circle-ellipsis::before {
+  content: "\e766";
+}
+
+.fa-camera-clock::before {
+  content: "\e767";
+}
+
 .fa-camera-movie::before {
   content: "\f8a9";
 }
@@ -15384,6 +17077,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-camera-security::before {
   content: "\f8fe";
+}
+
+.fa-camera-shutter::before {
+  content: "\e768";
 }
 
 .fa-camera-slash::before {
@@ -15442,6 +17139,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e642";
 }
 
+.fa-capsule::before {
+  content: "\e75a";
+}
+
 .fa-capsules::before {
   content: "\f46b";
 }
@@ -15482,6 +17183,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5e2";
 }
 
+.fa-car-key::before {
+  content: "\e7c0";
+}
+
 .fa-car-mirrors::before {
   content: "\e343";
 }
@@ -15500,6 +17205,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-car-side-bolt::before {
   content: "\e344";
+}
+
+.fa-car-siren::before {
+  content: "\e7c1";
+}
+
+.fa-car-siren-on::before {
+  content: "\e7c2";
 }
 
 .fa-car-tilt::before {
@@ -15552,6 +17265,22 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-caret-down::before {
   content: "\f0d7";
+}
+
+.fa-caret-large-down::before {
+  content: "\e82c";
+}
+
+.fa-caret-large-left::before {
+  content: "\e82d";
+}
+
+.fa-caret-large-right::before {
+  content: "\e82e";
+}
+
+.fa-caret-large-up::before {
+  content: "\e82f";
 }
 
 .fa-caret-left::before {
@@ -15866,6 +17595,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f7f0";
 }
 
+.fa-chemex::before {
+  content: "\e830";
+}
+
 .fa-cherries::before {
   content: "\e0ec";
 }
@@ -16090,8 +17823,28 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e0fc";
 }
 
+.fa-circle-austral::before {
+  content: "\e71b";
+}
+
+.fa-circle-australian-dollar::before {
+  content: "\e730";
+}
+
 .fa-circle-b::before {
   content: "\e0fd";
+}
+
+.fa-circle-baht::before {
+  content: "\e72d";
+}
+
+.fa-circle-bangladeshi-taka::before {
+  content: "\e701";
+}
+
+.fa-circle-bitcoin::before {
+  content: "\e737";
 }
 
 .fa-circle-bolt::before {
@@ -16104,6 +17857,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-circle-bookmark::before {
   content: "\e100";
+}
+
+.fa-circle-brazilian-real::before {
+  content: "\e6eb";
 }
 
 .fa-circle-c::before {
@@ -16134,6 +17891,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f331";
 }
 
+.fa-circle-cedi::before {
+  content: "\e742";
+}
+
+.fa-circle-cent::before {
+  content: "\e72a";
+}
+
 .fa-circle-check::before {
   content: "\f058";
 }
@@ -16154,8 +17919,28 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f139";
 }
 
+.fa-circle-chf::before {
+  content: "\e72c";
+}
+
+.fa-circle-colon::before {
+  content: "\e6fc";
+}
+
+.fa-circle-cruzeiro::before {
+  content: "\e722";
+}
+
+.fa-circle-currency::before {
+  content: "\e6ee";
+}
+
 .fa-circle-d::before {
   content: "\e104";
+}
+
+.fa-circle-danish-krone::before {
+  content: "\e746";
 }
 
 .fa-circle-dashed::before {
@@ -16172,6 +17957,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-circle-dollar-to-slot::before {
   content: "\f4b9";
+}
+
+.fa-circle-dong::before {
+  content: "\e723";
 }
 
 .fa-circle-dot::before {
@@ -16206,8 +17995,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e10c";
 }
 
+.fa-circle-equals::before {
+  content: "\e6b1";
+}
+
 .fa-circle-euro::before {
   content: "\e5ce";
+}
+
+.fa-circle-eurozone::before {
+  content: "\e745";
 }
 
 .fa-circle-exclamation::before {
@@ -16222,12 +18019,24 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e10e";
 }
 
+.fa-circle-florin::before {
+  content: "\e6e4";
+}
+
+.fa-circle-franc::before {
+  content: "\e721";
+}
+
 .fa-circle-g::before {
   content: "\e10f";
 }
 
 .fa-circle-gf::before {
   content: "\e67f";
+}
+
+.fa-circle-guarani::before {
+  content: "\e73b";
 }
 
 .fa-circle-h::before {
@@ -16238,16 +18047,36 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e110";
 }
 
+.fa-circle-half-horizontal::before {
+  content: "\e80c";
+}
+
 .fa-circle-half-stroke::before {
   content: "\f042";
+}
+
+.fa-circle-half-stroke-horizontal::before {
+  content: "\e80d";
 }
 
 .fa-circle-heart::before {
   content: "\f4c7";
 }
 
+.fa-circle-house::before {
+  content: "\e6c8";
+}
+
+.fa-circle-hryvnia::before {
+  content: "\e6ef";
+}
+
 .fa-circle-i::before {
   content: "\e111";
+}
+
+.fa-circle-indian-rupee::before {
+  content: "\e734";
 }
 
 .fa-circle-info::before {
@@ -16262,12 +18091,28 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e113";
 }
 
+.fa-circle-kip::before {
+  content: "\e6fd";
+}
+
 .fa-circle-l::before {
   content: "\e114";
 }
 
+.fa-circle-lari::before {
+  content: "\e71d";
+}
+
 .fa-circle-left::before {
   content: "\f359";
+}
+
+.fa-circle-lira::before {
+  content: "\e6f6";
+}
+
+.fa-circle-litecoin::before {
+  content: "\e6f4";
 }
 
 .fa-circle-location-arrow::before {
@@ -16278,6 +18123,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e115";
 }
 
+.fa-circle-malaysian-ringgit::before {
+  content: "\e6f9";
+}
+
+.fa-circle-manat::before {
+  content: "\e6fb";
+}
+
 .fa-circle-microphone::before {
   content: "\e116";
 }
@@ -16286,16 +18139,32 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e117";
 }
 
+.fa-circle-mill::before {
+  content: "\e702";
+}
+
 .fa-circle-minus::before {
   content: "\f056";
+}
+
+.fa-circle-moon::before {
+  content: "\e7e0";
 }
 
 .fa-circle-n::before {
   content: "\e118";
 }
 
+.fa-circle-naira::before {
+  content: "\e749";
+}
+
 .fa-circle-nodes::before {
   content: "\e4e2";
+}
+
+.fa-circle-norwegian-krone::before {
+  content: "\e738";
 }
 
 .fa-circle-notch::before {
@@ -16318,6 +18187,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f28b";
 }
 
+.fa-circle-peruvian-soles::before {
+  content: "\e6f3";
+}
+
+.fa-circle-peseta::before {
+  content: "\e741";
+}
+
+.fa-circle-peso::before {
+  content: "\e6ff";
+}
+
 .fa-circle-phone::before {
   content: "\e11b";
 }
@@ -16336,6 +18217,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-circle-plus::before {
   content: "\f055";
+}
+
+.fa-circle-polish-zloty::before {
+  content: "\e700";
 }
 
 .fa-circle-q::before {
@@ -16366,12 +18251,36 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f7ba";
 }
 
+.fa-circle-renminbi::before {
+  content: "\e6e9";
+}
+
 .fa-circle-right::before {
   content: "\f35a";
 }
 
+.fa-circle-ruble::before {
+  content: "\e6e5";
+}
+
+.fa-circle-rupee::before {
+  content: "\e714";
+}
+
+.fa-circle-rupiah::before {
+  content: "\e706";
+}
+
 .fa-circle-s::before {
   content: "\e121";
+}
+
+.fa-circle-share-nodes::before {
+  content: "\e6db";
+}
+
+.fa-circle-shekel::before {
+  content: "\e703";
 }
 
 .fa-circle-small::before {
@@ -16402,8 +18311,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f28d";
 }
 
+.fa-circle-swedish-krona::before {
+  content: "\e743";
+}
+
 .fa-circle-t::before {
   content: "\e124";
+}
+
+.fa-circle-tenge::before {
+  content: "\e725";
 }
 
 .fa-circle-three-quarters::before {
@@ -16416,6 +18333,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-circle-trash::before {
   content: "\e126";
+}
+
+.fa-circle-tugrik::before {
+  content: "\e711";
+}
+
+.fa-circle-turkish-lira::before {
+  content: "\e739";
 }
 
 .fa-circle-u::before {
@@ -16436,6 +18361,42 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-circle-user::before {
   content: "\f2bd";
+}
+
+.fa-circle-user-circle-check::before {
+  content: "\e79f";
+}
+
+.fa-circle-user-circle-exclamation::before {
+  content: "\e7a0";
+}
+
+.fa-circle-user-circle-minus::before {
+  content: "\e7a1";
+}
+
+.fa-circle-user-circle-moon::before {
+  content: "\e7a2";
+}
+
+.fa-circle-user-circle-plus::before {
+  content: "\e7a3";
+}
+
+.fa-circle-user-circle-question::before {
+  content: "\e7a4";
+}
+
+.fa-circle-user-circle-user::before {
+  content: "\e7a5";
+}
+
+.fa-circle-user-circle-xmark::before {
+  content: "\e7a6";
+}
+
+.fa-circle-user-clock::before {
+  content: "\e7a7";
 }
 
 .fa-circle-v::before {
@@ -16462,6 +18423,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e67e";
 }
 
+.fa-circle-won::before {
+  content: "\e6ec";
+}
+
 .fa-circle-x::before {
   content: "\e12e";
 }
@@ -16480,6 +18445,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-circle-z::before {
   content: "\e130";
+}
+
+.fa-circleapore-dollar::before {
+  content: "\e71e";
 }
 
 .fa-circles-overlap::before {
@@ -16524,6 +18493,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-clipboard-check::before {
   content: "\f46c";
+}
+
+.fa-clipboard-clock::before {
+  content: "\e756";
+}
+
+.fa-clipboard-exclamation::before {
+  content: "\e757";
 }
 
 .fa-clipboard-list::before {
@@ -16656,6 +18633,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-clone::before {
   content: "\f24d";
+}
+
+.fa-clone-plus::before {
+  content: "\e74c";
 }
 
 .fa-closed-captioning::before {
@@ -16958,6 +18939,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f651";
 }
 
+.fa-comment-dot::before {
+  content: "\e6dc";
+}
+
 .fa-comment-dots::before {
   content: "\f4ad";
 }
@@ -17034,6 +19019,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e14d";
 }
 
+.fa-comment-waveform::before {
+  content: "\e6dd";
+}
+
 .fa-comment-xmark::before {
   content: "\f4b5";
 }
@@ -17088,6 +19077,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-computer-mouse::before {
   content: "\f8cc";
+}
+
+.fa-computer-mouse-button-left::before {
+  content: "\e7cd";
+}
+
+.fa-computer-mouse-button-right::before {
+  content: "\e7ce";
 }
 
 .fa-computer-mouse-scrollwheel::before {
@@ -17274,6 +19271,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f44a";
 }
 
+.fa-currency-sign::before {
+  content: "\e72b";
+}
+
 .fa-custard::before {
   content: "\e403";
 }
@@ -17284,6 +19285,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-dagger::before {
   content: "\f6cb";
+}
+
+.fa-danish-krone-sign::before {
+  content: "\e720";
 }
 
 .fa-dash::before {
@@ -17402,6 +19407,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e162";
 }
 
+.fa-dialpad::before {
+  content: "\e7cc";
+}
+
 .fa-diamond::before {
   content: "\f219";
 }
@@ -17484,6 +19493,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-diploma::before {
   content: "\f5ea";
+}
+
+.fa-direction-left-right::before {
+  content: "\e6be";
+}
+
+.fa-direction-up-down::before {
+  content: "\e6bf";
 }
 
 .fa-disc-drive::before {
@@ -17590,6 +19607,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f52b";
 }
 
+.fa-dot::before {
+  content: "\e7d1";
+}
+
 .fa-dove::before {
   content: "\f4ba";
 }
@@ -17622,6 +19643,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f309";
 }
 
+.fa-down-long-to-line::before {
+  content: "\e6c0";
+}
+
 .fa-down-right::before {
   content: "\e16b";
 }
@@ -17636,6 +19661,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-down-to-line::before {
   content: "\f34a";
+}
+
+.fa-down-up::before {
+  content: "\e6c1";
 }
 
 .fa-download::before {
@@ -17662,6 +19691,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f792";
 }
 
+.fa-dress::before {
+  content: "\e6d1";
+}
+
 .fa-drone::before {
   content: "\f85f";
 }
@@ -17680,6 +19713,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-droplet-percent::before {
   content: "\f750";
+}
+
+.fa-droplet-plus::before {
+  content: "\e800";
 }
 
 .fa-droplet-slash::before {
@@ -17738,6 +19775,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5f0";
 }
 
+.fa-ear-circle-checkmark::before {
+  content: "\e75b";
+}
+
 .fa-ear-deaf::before {
   content: "\f2a4";
 }
@@ -17748,6 +19789,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-ear-muffs::before {
   content: "\f795";
+}
+
+.fa-ear-triangle-exclamation::before {
+  content: "\e75c";
+}
+
+.fa-ear-waveform::before {
+  content: "\e75d";
 }
 
 .fa-earth-africa::before {
@@ -17834,6 +19883,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e4e8";
 }
 
+.fa-envelope-circle-user::before {
+  content: "\e6de";
+}
+
 .fa-envelope-dot::before {
   content: "\e16f";
 }
@@ -17848,6 +19901,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-envelope-open-text::before {
   content: "\f658";
+}
+
+.fa-envelope-ribbon::before {
+  content: "\e829";
 }
 
 .fa-envelopes::before {
@@ -17876,6 +19933,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-euro-sign::before {
   content: "\f153";
+}
+
+.fa-eurozone-sign::before {
+  content: "\e740";
 }
 
 .fa-excavator::before {
@@ -18246,6 +20307,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e38b";
 }
 
+.fa-face-shaking::before {
+  content: "\e79c";
+}
+
+.fa-face-shaking-horizontal::before {
+  content: "\e79d";
+}
+
+.fa-face-shaking-vertical::before {
+  content: "\e79e";
+}
+
 .fa-face-shush::before {
   content: "\e38c";
 }
@@ -18450,6 +20523,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f15b";
 }
 
+.fa-file-aiff::before {
+  content: "\e7fb";
+}
+
 .fa-file-arrow-down::before {
   content: "\f56d";
 }
@@ -18462,8 +20539,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f1c7";
 }
 
+.fa-file-ban::before {
+  content: "\e758";
+}
+
 .fa-file-binary::before {
   content: "\e175";
+}
+
+.fa-file-brackets-curly::before {
+  content: "\e804";
 }
 
 .fa-file-cad::before {
@@ -18602,6 +20687,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f477";
 }
 
+.fa-file-midi::before {
+  content: "\e805";
+}
+
 .fa-file-minus::before {
   content: "\f318";
 }
@@ -18620,6 +20709,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-file-music::before {
   content: "\f8b6";
+}
+
+.fa-file-odf::before {
+  content: "\e7fc";
 }
 
 .fa-file-pdf::before {
@@ -18674,6 +20767,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e64b";
 }
 
+.fa-file-tex::before {
+  content: "\e7fd";
+}
+
 .fa-file-user::before {
   content: "\f65c";
 }
@@ -18684,6 +20781,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-file-video::before {
   content: "\f1c8";
+}
+
+.fa-file-wav::before {
+  content: "\e7fe";
 }
 
 .fa-file-waveform::before {
@@ -18738,12 +20839,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f8b7";
 }
 
-.fa-film-simple::before {
-  content: "\f3a0";
+.fa-film-music::before {
+  content: "\e769";
 }
 
 .fa-film-slash::before {
   content: "\e179";
+}
+
+.fa-film-stack::before {
+  content: "\e76b";
 }
 
 .fa-films::before {
@@ -18942,6 +21047,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e053";
 }
 
+.fa-folder-arrow-left::before {
+  content: "\e7d2";
+}
+
+.fa-folder-arrow-right::before {
+  content: "\e7d3";
+}
+
 .fa-folder-arrow-up::before {
   content: "\e054";
 }
@@ -19028,6 +21141,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-font-case::before {
   content: "\f866";
+}
+
+.fa-foot-wing::before {
+  content: "\e834";
 }
 
 .fa-football::before {
@@ -19134,6 +21251,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e00a";
 }
 
+.fa-garage-empty::before {
+  content: "\e6c9";
+}
+
 .fa-garage-open::before {
   content: "\e00b";
 }
@@ -19144,6 +21265,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-gas-pump::before {
   content: "\f52f";
+}
+
+.fa-gas-pump-left::before {
+  content: "\e778";
+}
+
+.fa-gas-pump-right::before {
+  content: "\e779";
 }
 
 .fa-gas-pump-slash::before {
@@ -19366,6 +21495,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e196";
 }
 
+.fa-grid-2-minus::before {
+  content: "\e6aa";
+}
+
 .fa-grid-2-plus::before {
   content: "\e197";
 }
@@ -19382,16 +21515,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e3ad";
 }
 
-.fa-grid-horizontal::before {
-  content: "\e307";
-}
-
 .fa-grid-round::before {
   content: "\e5da";
 }
 
 .fa-grid-round-2::before {
   content: "\e5db";
+}
+
+.fa-grid-round-2-minus::before {
+  content: "\e6ab";
 }
 
 .fa-grid-round-2-plus::before {
@@ -19610,6 +21743,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e1a4";
 }
 
+.fa-hand-holding-star::before {
+  content: "\e801";
+}
+
 .fa-hand-horns::before {
   content: "\e1a9";
 }
@@ -19656,6 +21793,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-hand-scissors::before {
   content: "\f257";
+}
+
+.fa-hand-shaka::before {
+  content: "\e831";
 }
 
 .fa-hand-sparkles::before {
@@ -19730,14 +21871,6 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f4c4";
 }
 
-.fa-handshake-simple::before {
-  content: "\f4c6";
-}
-
-.fa-handshake-simple-slash::before {
-  content: "\e05f";
-}
-
 .fa-handshake-slash::before {
   content: "\e060";
 }
@@ -19798,6 +21931,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f808";
 }
 
+.fa-head-side-circuit::before {
+  content: "\e75e";
+}
+
 .fa-head-side-cough::before {
   content: "\e061";
 }
@@ -19830,6 +21967,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f809";
 }
 
+.fa-head-side-speak::before {
+  content: "\e75f";
+}
+
 .fa-head-side-virus::before {
   content: "\e064";
 }
@@ -19842,8 +21983,8 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f025";
 }
 
-.fa-headphones-simple::before {
-  content: "\f58f";
+.fa-headphones-slash::before {
+  content: "\e77c";
 }
 
 .fa-headset::before {
@@ -19894,6 +22035,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f21e";
 }
 
+.fa-heart-slash::before {
+  content: "\e78e";
+}
+
+.fa-hearts::before {
+  content: "\e78f";
+}
+
 .fa-heat::before {
   content: "\e00c";
 }
@@ -19930,6 +22079,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e1ad";
 }
 
+.fa-hexagon-equals::before {
+  content: "\e6b2";
+}
+
 .fa-hexagon-exclamation::before {
   content: "\e417";
 }
@@ -19956,10 +22109,6 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-hexagon-vertical-nft::before {
   content: "\e505";
-}
-
-.fa-hexagon-vertical-nft-slanted::before {
-  content: "\e506";
 }
 
 .fa-hexagon-xmark::before {
@@ -19998,6 +22147,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f453";
 }
 
+.fa-hockey-stick::before {
+  content: "\e7e6";
+}
+
 .fa-hockey-stick-puck::before {
   content: "\e3ae";
 }
@@ -20032,6 +22185,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-horse-saddle::before {
   content: "\f8c3";
+}
+
+.fa-horseshoe::before {
+  content: "\e81a";
 }
 
 .fa-hose::before {
@@ -20222,6 +22379,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e1b4";
 }
 
+.fa-house-unlock::before {
+  content: "\e6ca";
+}
+
 .fa-house-user::before {
   content: "\e1b0";
 }
@@ -20298,8 +22459,28 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f03e";
 }
 
+.fa-image-circle-arrow-down::before {
+  content: "\e76c";
+}
+
+.fa-image-circle-check::before {
+  content: "\e76d";
+}
+
+.fa-image-circle-plus::before {
+  content: "\e76e";
+}
+
+.fa-image-circle-xmark::before {
+  content: "\e76f";
+}
+
 .fa-image-landscape::before {
   content: "\e1b5";
+}
+
+.fa-image-music::before {
+  content: "\e770";
 }
 
 .fa-image-polaroid::before {
@@ -20316,6 +22497,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-image-slash::before {
   content: "\e1b7";
+}
+
+.fa-image-stack::before {
+  content: "\e771";
 }
 
 .fa-image-user::before {
@@ -20426,6 +22611,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e517";
 }
 
+.fa-jeans::before {
+  content: "\e6d2";
+}
+
+.fa-jeans-straight::before {
+  content: "\e6d3";
+}
+
 .fa-jedi::before {
   content: "\f669";
 }
@@ -20472,6 +22665,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-kerning::before {
   content: "\f86f";
+}
+
+.fa-kettlebell::before {
+  content: "\e832";
 }
 
 .fa-key::before {
@@ -20690,6 +22887,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e66c";
 }
 
+.fa-left-from-dotted-line::before {
+  content: "\e6c2";
+}
+
 .fa-left-from-line::before {
   content: "\f348";
 }
@@ -20708,6 +22909,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-left-to-bracket::before {
   content: "\e66d";
+}
+
+.fa-left-to-dotted-line::before {
+  content: "\e6c3";
 }
 
 .fa-left-to-line::before {
@@ -20898,6 +23103,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f124";
 }
 
+.fa-location-arrow-slash::before {
+  content: "\e77a";
+}
+
 .fa-location-arrow-up::before {
   content: "\e63a";
 }
@@ -21010,6 +23219,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e067";
 }
 
+.fa-lychee::before {
+  content: "\e824";
+}
+
 .fa-m::before {
   content: "\4d";
 }
@@ -21072,6 +23285,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-mailbox-flag-up::before {
   content: "\e5bb";
+}
+
+.fa-mailbox-open-empty::before {
+  content: "\e821";
+}
+
+.fa-mailbox-open-letter::before {
+  content: "\e823";
+}
+
+.fa-malaysian-ringgit-sign::before {
+  content: "\e6fa";
 }
 
 .fa-manat-sign::before {
@@ -21266,6 +23491,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f650";
 }
 
+.fa-message-dot::before {
+  content: "\e6df";
+}
+
 .fa-message-dots::before {
   content: "\f4a3";
 }
@@ -21338,6 +23567,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e1e6";
 }
 
+.fa-message-waveform::before {
+  content: "\e6e0";
+}
+
 .fa-message-xmark::before {
   content: "\f4ab";
 }
@@ -21386,12 +23619,24 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f130";
 }
 
+.fa-microphone-circle-plus::before {
+  content: "\e77d";
+}
+
+.fa-microphone-circle-xmark::before {
+  content: "\e77e";
+}
+
 .fa-microphone-lines::before {
   content: "\f3c9";
 }
 
 .fa-microphone-lines-slash::before {
   content: "\f539";
+}
+
+.fa-microphone-signal-meter::before {
+  content: "\e760";
 }
 
 .fa-microphone-slash::before {
@@ -21408,6 +23653,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-microwave::before {
   content: "\e01b";
+}
+
+.fa-midi::before {
+  content: "\e806";
 }
 
 .fa-mill-sign::before {
@@ -21434,6 +23683,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f3ce";
 }
 
+.fa-mobile-arrow-down::before {
+  content: "\e74b";
+}
+
 .fa-mobile-button::before {
   content: "\f10b";
 }
@@ -21444,6 +23697,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-mobile-retro::before {
   content: "\e527";
+}
+
+.fa-mobile-rotate::before {
+  content: "\e813";
+}
+
+.fa-mobile-rotate-reverse::before {
+  content: "\e814";
 }
 
 .fa-mobile-screen::before {
@@ -21460,6 +23721,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-mobile-signal-out::before {
   content: "\e1f0";
+}
+
+.fa-mobile-slash::before {
+  content: "\e815";
+}
+
+.fa-mobile-vibrate::before {
+  content: "\e816";
+}
+
+.fa-mobile-vibrate-slash::before {
+  content: "\e817";
 }
 
 .fa-money-bill::before {
@@ -21552,6 +23825,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-moon-over-sun::before {
   content: "\f74a";
+}
+
+.fa-moon-star::before {
+  content: "\e7c9";
 }
 
 .fa-moon-stars::before {
@@ -21722,6 +23999,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e1fd";
 }
 
+.fa-non-binary::before {
+  content: "\e807";
+}
+
+.fa-norwegian-krone-sign::before {
+  content: "\e6e8";
+}
+
 .fa-nose::before {
   content: "\e5bd";
 }
@@ -21756,6 +24041,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-notes-medical::before {
   content: "\f481";
+}
+
+.fa-notes-sticky::before {
+  content: "\e759";
 }
 
 .fa-o::before {
@@ -21826,6 +24115,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e203";
 }
 
+.fa-octagon-equals::before {
+  content: "\e6b3";
+}
+
 .fa-octagon-exclamation::before {
   content: "\e204";
 }
@@ -21880,6 +24173,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-onion::before {
   content: "\e427";
+}
+
+.fa-open-captioning::before {
+  content: "\e77f";
 }
 
 .fa-option::before {
@@ -21942,8 +24239,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5a9";
 }
 
+.fa-paintbrush-fine-slash::before {
+  content: "\e74d";
+}
+
 .fa-paintbrush-pencil::before {
   content: "\e206";
+}
+
+.fa-paintbrush-slash::before {
+  content: "\e74e";
 }
 
 .fa-palette::before {
@@ -21984,6 +24289,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-panorama::before {
   content: "\e209";
+}
+
+.fa-panties::before {
+  content: "\e6d4";
+}
+
+.fa-pants::before {
+  content: "\e6d5";
+}
+
+.fa-pants-straight::before {
+  content: "\e6d6";
 }
 
 .fa-paper-plane::before {
@@ -22142,12 +24459,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f303";
 }
 
+.fa-pencil-line::before {
+  content: "\e74f";
+}
+
 .fa-pencil-mechanical::before {
   content: "\e5ca";
 }
 
 .fa-pencil-slash::before {
   content: "\e215";
+}
+
+.fa-pentagon::before {
+  content: "\e790";
 }
 
 .fa-people::before {
@@ -22222,12 +24547,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f183";
 }
 
+.fa-person-arms-raised::before {
+  content: "\e783";
+}
+
 .fa-person-arrow-down-to-line::before {
   content: "\e538";
 }
 
 .fa-person-arrow-up-from-line::before {
   content: "\e539";
+}
+
+.fa-person-basketball::before {
+  content: "\e784";
 }
 
 .fa-person-biking::before {
@@ -22256,6 +24589,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-person-carry-box::before {
   content: "\f4cf";
+}
+
+.fa-person-carry-empty::before {
+  content: "\e785";
 }
 
 .fa-person-chalkboard::before {
@@ -22338,6 +24675,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e023";
 }
 
+.fa-person-golfing::before {
+  content: "\e786";
+}
+
 .fa-person-half-dress::before {
   content: "\e548";
 }
@@ -22348,6 +24689,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-person-hiking::before {
   content: "\f6ec";
+}
+
+.fa-person-limbs-wide::before {
+  content: "\e787";
+}
+
+.fa-person-meditating::before {
+  content: "\e7e1";
 }
 
 .fa-person-military-pointing::before {
@@ -22398,6 +24747,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e21f";
 }
 
+.fa-person-seat-window::before {
+  content: "\e788";
+}
+
 .fa-person-shelter::before {
   content: "\e54f";
 }
@@ -22442,8 +24795,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f7d1";
 }
 
+.fa-person-soccer::before {
+  content: "\e789";
+}
+
 .fa-person-swimming::before {
   content: "\f5c4";
+}
+
+.fa-person-swimming-pool::before {
+  content: "\e78a";
+}
+
+.fa-person-swimming-water::before {
+  content: "\e78b";
 }
 
 .fa-person-through-window::before {
@@ -22482,6 +24847,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f29d";
 }
 
+.fa-person-water-arms-raised::before {
+  content: "\e78c";
+}
+
+.fa-person-waving::before {
+  content: "\e78d";
+}
+
+.fa-peruvian-soles-sign::before {
+  content: "\e705";
+}
+
 .fa-peseta-sign::before {
   content: "\e221";
 }
@@ -22504,6 +24881,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-phone-arrow-up-right::before {
   content: "\e224";
+}
+
+.fa-phone-connection::before {
+  content: "\e6e1";
 }
 
 .fa-phone-flip::before {
@@ -22542,6 +24923,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f2a0";
 }
 
+.fa-phone-waveform::before {
+  content: "\e6e2";
+}
+
 .fa-phone-xmark::before {
   content: "\e227";
 }
@@ -22572,6 +24957,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-pickleball::before {
   content: "\e435";
+}
+
+.fa-picture-in-picture::before {
+  content: "\e80b";
 }
 
 .fa-pie::before {
@@ -22666,6 +25055,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f3de";
 }
 
+.fa-plane-flying::before {
+  content: "\e7bb";
+}
+
+.fa-plane-landing-gear::before {
+  content: "\e7bc";
+}
+
 .fa-plane-lock::before {
   content: "\e558";
 }
@@ -22712,6 +25109,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-play::before {
   content: "\f04b";
+}
+
+.fa-play-flip::before {
+  content: "\e780";
 }
 
 .fa-play-pause::before {
@@ -22774,6 +25175,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e021";
 }
 
+.fa-polish-zloty-sign::before {
+  content: "\e70b";
+}
+
 .fa-poll-people::before {
   content: "\f759";
 }
@@ -22804,6 +25209,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-popsicle::before {
   content: "\e43e";
+}
+
+.fa-postage-stamp::before {
+  content: "\e6e3";
 }
 
 .fa-pot-food::before {
@@ -22862,6 +25271,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e442";
 }
 
+.fa-pump-impeller::before {
+  content: "\e835";
+}
+
 .fa-pump-medical::before {
   content: "\e06a";
 }
@@ -22892,6 +25305,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-qrcode::before {
   content: "\f029";
+}
+
+.fa-qrcode-read::before {
+  content: "\e799";
 }
 
 .fa-question::before {
@@ -22950,6 +25367,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f75b";
 }
 
+.fa-rainbow-half::before {
+  content: "\e7ca";
+}
+
 .fa-raindrops::before {
   content: "\f75c";
 }
@@ -22982,6 +25403,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f2fa";
 }
 
+.fa-rectangle-4k::before {
+  content: "\e772";
+}
+
 .fa-rectangle-ad::before {
   content: "\f641";
 }
@@ -22990,8 +25415,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f463";
 }
 
+.fa-rectangle-beta::before {
+  content: "\e808";
+}
+
 .fa-rectangle-code::before {
   content: "\e322";
+}
+
+.fa-rectangle-high-dynamic-range::before {
+  content: "\e773";
 }
 
 .fa-rectangle-history::before {
@@ -23010,8 +25443,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f022";
 }
 
+.fa-rectangle-minus::before {
+  content: "\e6b4";
+}
+
+.fa-rectangle-plus::before {
+  content: "\e6b5";
+}
+
 .fa-rectangle-pro::before {
   content: "\e235";
+}
+
+.fa-rectangle-tall::before {
+  content: "\e791";
 }
 
 .fa-rectangle-terminal::before {
@@ -23024,6 +25469,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-rectangle-vertical-history::before {
   content: "\e237";
+}
+
+.fa-rectangle-video-on-demand::before {
+  content: "\e774";
 }
 
 .fa-rectangle-wide::before {
@@ -23064,6 +25513,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-registered::before {
   content: "\f25d";
+}
+
+.fa-renminbi-sign::before {
+  content: "\e73c";
 }
 
 .fa-repeat::before {
@@ -23118,6 +25571,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f2f5";
 }
 
+.fa-right-from-dotted-line::before {
+  content: "\e6c4";
+}
+
 .fa-right-from-line::before {
   content: "\f347";
 }
@@ -23140,6 +25597,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-right-to-bracket::before {
   content: "\f2f6";
+}
+
+.fa-right-to-dotted-line::before {
+  content: "\e6c5";
 }
 
 .fa-right-to-line::before {
@@ -23204,6 +25665,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-rocket-launch::before {
   content: "\e027";
+}
+
+.fa-rocket-vertical::before {
+  content: "\e7bd";
 }
 
 .fa-roller-coaster::before {
@@ -23414,8 +25879,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e56f";
 }
 
+.fa-school-unlock::before {
+  content: "\e6cb";
+}
+
 .fa-scissors::before {
   content: "\f0c4";
+}
+
+.fa-scooter::before {
+  content: "\e7c3";
 }
 
 .fa-screen-users::before {
@@ -23478,8 +25951,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e243";
 }
 
+.fa-seat::before {
+  content: "\e764";
+}
+
 .fa-seat-airline::before {
   content: "\e244";
+}
+
+.fa-seat-airline-window::before {
+  content: "\e7be";
+}
+
+.fa-seats::before {
+  content: "\e765";
 }
 
 .fa-section::before {
@@ -23520,6 +26005,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-sensor-triangle-exclamation::before {
   content: "\e029";
+}
+
+.fa-septagon::before {
+  content: "\e820";
 }
 
 .fa-server::before {
@@ -23618,6 +26107,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e24b";
 }
 
+.fa-shield-user::before {
+  content: "\e809";
+}
+
 .fa-shield-virus::before {
   content: "\e06c";
 }
@@ -23630,8 +26123,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f21a";
 }
 
+.fa-ship-large::before {
+  content: "\e810";
+}
+
 .fa-shirt::before {
   content: "\f553";
+}
+
+.fa-shirt-jersey::before {
+  content: "\e6d7";
 }
 
 .fa-shirt-long-sleeve::before {
@@ -23650,6 +26151,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f821";
 }
 
+.fa-shoe::before {
+  content: "\e6d8";
+}
+
 .fa-shoe-prints::before {
   content: "\f54b";
 }
@@ -23658,12 +26163,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f54f";
 }
 
+.fa-shop-24::before {
+  content: "\e79a";
+}
+
 .fa-shop-lock::before {
   content: "\e4a5";
 }
 
 .fa-shop-slash::before {
   content: "\e070";
+}
+
+.fa-shorts::before {
+  content: "\e6d9";
 }
 
 .fa-shovel::before {
@@ -23700,6 +26213,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-shuttle-space::before {
   content: "\f197";
+}
+
+.fa-shuttle-space-vertical::before {
+  content: "\e7bf";
 }
 
 .fa-shuttlecock::before {
@@ -23790,6 +26307,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f68c";
 }
 
+.fa-signapore-dollar-sign::before {
+  content: "\e72e";
+}
+
 .fa-signature::before {
   content: "\f5b7";
 }
@@ -23812,6 +26333,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-sim-cards::before {
   content: "\e251";
+}
+
+.fa-single-quote-left::before {
+  content: "\e81b";
+}
+
+.fa-single-quote-right::before {
+  content: "\e81c";
 }
 
 .fa-sink::before {
@@ -23878,6 +26407,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e252";
 }
 
+.fa-slider-circle::before {
+  content: "\e750";
+}
+
 .fa-sliders::before {
   content: "\f1de";
 }
@@ -23910,6 +26443,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f716";
 }
 
+.fa-sneaker::before {
+  content: "\e6da";
+}
+
+.fa-sneaker-running::before {
+  content: "\e819";
+}
+
 .fa-snooze::before {
   content: "\f880";
 }
@@ -23936,6 +26477,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-snowman-head::before {
   content: "\f79b";
+}
+
+.fa-snowmobile-blank::before {
+  content: "\e7c4";
 }
 
 .fa-snowplow::before {
@@ -24026,6 +26571,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f719";
 }
 
+.fa-spine::before {
+  content: "\e761";
+}
+
 .fa-spinner::before {
   content: "\f110";
 }
@@ -24036,6 +26585,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-spinner-third::before {
   content: "\f3f4";
+}
+
+.fa-spiral::before {
+  content: "\e80a";
 }
 
 .fa-split::before {
@@ -24158,16 +26711,40 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f14c";
 }
 
+.fa-square-austral::before {
+  content: "\e726";
+}
+
+.fa-square-australian-dollar::before {
+  content: "\e718";
+}
+
 .fa-square-b::before {
   content: "\e264";
+}
+
+.fa-square-baht::before {
+  content: "\e719";
+}
+
+.fa-square-bangladeshi-taka::before {
+  content: "\e744";
 }
 
 .fa-square-binary::before {
   content: "\e69b";
 }
 
+.fa-square-bitcoin::before {
+  content: "\e6f2";
+}
+
 .fa-square-bolt::before {
   content: "\e265";
+}
+
+.fa-square-brazilian-real::before {
+  content: "\e6f1";
 }
 
 .fa-square-c::before {
@@ -24190,6 +26767,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f151";
 }
 
+.fa-square-cedi::before {
+  content: "\e729";
+}
+
+.fa-square-cent::before {
+  content: "\e6f0";
+}
+
 .fa-square-check::before {
   content: "\f14a";
 }
@@ -24210,12 +26795,32 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f32c";
 }
 
+.fa-square-chf::before {
+  content: "\e6e6";
+}
+
 .fa-square-code::before {
   content: "\e267";
 }
 
+.fa-square-colon::before {
+  content: "\e73a";
+}
+
+.fa-square-cruzeiro::before {
+  content: "\e6ed";
+}
+
+.fa-square-currency::before {
+  content: "\e70c";
+}
+
 .fa-square-d::before {
   content: "\e268";
+}
+
+.fa-square-danish-krone::before {
+  content: "\e747";
 }
 
 .fa-square-dashed::before {
@@ -24232,6 +26837,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-square-dollar::before {
   content: "\f2e9";
+}
+
+.fa-square-dong::before {
+  content: "\e70f";
 }
 
 .fa-square-down::before {
@@ -24262,6 +26871,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f199";
 }
 
+.fa-square-equals::before {
+  content: "\e6b6";
+}
+
+.fa-square-euro::before {
+  content: "\e732";
+}
+
+.fa-square-eurozone::before {
+  content: "\e727";
+}
+
 .fa-square-exclamation::before {
   content: "\f321";
 }
@@ -24270,8 +26891,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e270";
 }
 
+.fa-square-florin::before {
+  content: "\e717";
+}
+
 .fa-square-fragile::before {
   content: "\f49b";
+}
+
+.fa-square-franc::before {
+  content: "\e72f";
 }
 
 .fa-square-full::before {
@@ -24282,16 +26911,44 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e271";
 }
 
+.fa-square-guarani::before {
+  content: "\e70e";
+}
+
 .fa-square-h::before {
   content: "\f0fd";
+}
+
+.fa-square-half::before {
+  content: "\e792";
+}
+
+.fa-square-half-horizontal::before {
+  content: "\e80e";
+}
+
+.fa-square-half-stroke::before {
+  content: "\e793";
+}
+
+.fa-square-half-stroke-horizontal::before {
+  content: "\e80f";
 }
 
 .fa-square-heart::before {
   content: "\f4c8";
 }
 
+.fa-square-hryvnia::before {
+  content: "\e710";
+}
+
 .fa-square-i::before {
   content: "\e272";
+}
+
+.fa-square-indian-rupee::before {
+  content: "\e6f5";
 }
 
 .fa-square-info::before {
@@ -24310,20 +26967,52 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e488";
 }
 
+.fa-square-kip::before {
+  content: "\e70d";
+}
+
 .fa-square-l::before {
   content: "\e275";
+}
+
+.fa-square-lari::before {
+  content: "\e73f";
 }
 
 .fa-square-left::before {
   content: "\f351";
 }
 
+.fa-square-lira::before {
+  content: "\e6e7";
+}
+
 .fa-square-list::before {
   content: "\e489";
 }
 
+.fa-square-litecoin::before {
+  content: "\e6f7";
+}
+
 .fa-square-m::before {
   content: "\e276";
+}
+
+.fa-square-malaysian-ringgit::before {
+  content: "\e748";
+}
+
+.fa-square-manat::before {
+  content: "\e704";
+}
+
+.fa-square-microphone::before {
+  content: "\e781";
+}
+
+.fa-square-mill::before {
+  content: "\e70a";
 }
 
 .fa-square-minus::before {
@@ -24334,8 +27023,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e277";
 }
 
+.fa-square-naira::before {
+  content: "\e708";
+}
+
 .fa-square-nfi::before {
   content: "\e576";
+}
+
+.fa-square-norwegian-krone::before {
+  content: "\e707";
 }
 
 .fa-square-o::before {
@@ -24362,6 +27059,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e577";
 }
 
+.fa-square-peruvian-soles::before {
+  content: "\e716";
+}
+
+.fa-square-peseta::before {
+  content: "\e6ea";
+}
+
+.fa-square-peso::before {
+  content: "\e71a";
+}
+
 .fa-square-phone::before {
   content: "\f098";
 }
@@ -24376,6 +27085,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-square-plus::before {
   content: "\f0fe";
+}
+
+.fa-square-polish-zloty::before {
+  content: "\e736";
 }
 
 .fa-square-poll-horizontal::before {
@@ -24406,6 +27119,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e27c";
 }
 
+.fa-square-renminbi::before {
+  content: "\e73d";
+}
+
 .fa-square-right::before {
   content: "\f352";
 }
@@ -24426,12 +27143,28 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f143";
 }
 
+.fa-square-ruble::before {
+  content: "\e6f8";
+}
+
+.fa-square-rupee::before {
+  content: "\e715";
+}
+
+.fa-square-rupiah::before {
+  content: "\e712";
+}
+
 .fa-square-s::before {
   content: "\e27d";
 }
 
 .fa-square-share-nodes::before {
   content: "\f1e1";
+}
+
+.fa-square-shekel::before {
+  content: "\e735";
 }
 
 .fa-square-sliders::before {
@@ -24450,8 +27183,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e27f";
 }
 
+.fa-square-sterling::before {
+  content: "\e713";
+}
+
+.fa-square-swedish-krona::before {
+  content: "\e71c";
+}
+
 .fa-square-t::before {
   content: "\e280";
+}
+
+.fa-square-tenge::before {
+  content: "\e731";
 }
 
 .fa-square-terminal::before {
@@ -24460,6 +27205,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-square-this-way-up::before {
   content: "\f49f";
+}
+
+.fa-square-tugrik::before {
+  content: "\e728";
+}
+
+.fa-square-turkish-lira::before {
+  content: "\e71f";
 }
 
 .fa-square-u::before {
@@ -24494,6 +27247,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e285";
 }
 
+.fa-square-won::before {
+  content: "\e709";
+}
+
 .fa-square-x::before {
   content: "\e286";
 }
@@ -24506,8 +27263,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e287";
 }
 
+.fa-square-yen::before {
+  content: "\e724";
+}
+
 .fa-square-z::before {
   content: "\e288";
+}
+
+.fa-squareapore-dollar::before {
+  content: "\e733";
 }
 
 .fa-squid::before {
@@ -24518,12 +27283,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f71a";
 }
 
+.fa-stadium::before {
+  content: "\e6cc";
+}
+
 .fa-staff::before {
   content: "\f71b";
 }
 
 .fa-staff-snake::before {
   content: "\e579";
+}
+
+.fa-stair-car::before {
+  content: "\e7c5";
 }
 
 .fa-stairs::before {
@@ -24654,6 +27427,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f54e";
 }
 
+.fa-store-24::before {
+  content: "\e79b";
+}
+
 .fa-store-lock::before {
   content: "\e4a6";
 }
@@ -24766,6 +27543,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f5c3";
 }
 
+.fa-swedish-krona-sign::before {
+  content: "\e73e";
+}
+
 .fa-sword::before {
   content: "\f71c";
 }
@@ -24822,6 +27603,22 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e690";
 }
 
+.fa-table-cells-columns::before {
+  content: "\e6ac";
+}
+
+.fa-table-cells-header::before {
+  content: "\e6ad";
+}
+
+.fa-table-cells-header-lock::before {
+  content: "\e6ae";
+}
+
+.fa-table-cells-header-unlock::before {
+  content: "\e6af";
+}
+
 .fa-table-cells-large::before {
   content: "\f009";
 }
@@ -24836,6 +27633,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-table-cells-row-unlock::before {
   content: "\e691";
+}
+
+.fa-table-cells-rows::before {
+  content: "\e6b0";
 }
 
 .fa-table-cells-unlock::before {
@@ -24938,6 +27739,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e451";
 }
 
+.fa-tank-recovery::before {
+  content: "\e825";
+}
+
 .fa-tank-water::before {
   content: "\e452";
 }
@@ -25014,6 +27819,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f2ca";
 }
 
+.fa-temperature-slash::before {
+  content: "\e7cb";
+}
+
 .fa-temperature-snow::before {
   content: "\f768";
 }
@@ -25052,6 +27861,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-tent-arrows-down::before {
   content: "\e581";
+}
+
+.fa-tent-circus::before {
+  content: "\e6cd";
 }
 
 .fa-tent-double-peak::before {
@@ -25108,6 +27921,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-thumbtack::before {
   content: "\f08d";
+}
+
+.fa-thumbtack-angle::before {
+  content: "\e751";
+}
+
+.fa-thumbtack-angle-slash::before {
+  content: "\e752";
 }
 
 .fa-thumbtack-slash::before {
@@ -25204,14 +28025,6 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-toilet-paper::before {
   content: "\f71e";
-}
-
-.fa-toilet-paper-blank::before {
-  content: "\f71f";
-}
-
-.fa-toilet-paper-blank-under::before {
-  content: "\e29f";
 }
 
 .fa-toilet-paper-check::before {
@@ -25326,6 +28139,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f238";
 }
 
+.fa-train-stop::before {
+  content: "\e81f";
+}
+
 .fa-train-subway::before {
   content: "\f239";
 }
@@ -25346,12 +28163,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e454";
 }
 
+.fa-transducer::before {
+  content: "\e826";
+}
+
 .fa-transformer-bolt::before {
   content: "\e2a4";
 }
 
 .fa-transgender::before {
   content: "\f225";
+}
+
+.fa-transmission::before {
+  content: "\e802";
 }
 
 .fa-transporter::before {
@@ -25526,6 +28351,26 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e588";
 }
 
+.fa-triple-chevrons-down::before {
+  content: "\e7f7";
+}
+
+.fa-triple-chevrons-left::before {
+  content: "\e7f8";
+}
+
+.fa-triple-chevrons-right::before {
+  content: "\e7f9";
+}
+
+.fa-triple-chevrons-up::before {
+  content: "\e7fa";
+}
+
+.fa-trombone::before {
+  content: "\e782";
+}
+
 .fa-trophy::before {
   content: "\f091";
 }
@@ -25634,6 +28479,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f4dd";
 }
 
+.fa-truck-suv::before {
+  content: "\e7c6";
+}
+
 .fa-truck-tow::before {
   content: "\e2b8";
 }
@@ -25726,6 +28575,38 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\55";
 }
 
+.fa-u-turn-down-left::before {
+  content: "\e7ef";
+}
+
+.fa-u-turn-down-right::before {
+  content: "\e7f0";
+}
+
+.fa-u-turn-left-down::before {
+  content: "\e7f1";
+}
+
+.fa-u-turn-left-up::before {
+  content: "\e7f2";
+}
+
+.fa-u-turn-right-down::before {
+  content: "\e7f3";
+}
+
+.fa-u-turn-right-up::before {
+  content: "\e7f4";
+}
+
+.fa-u-turn-up-left::before {
+  content: "\e7f5";
+}
+
+.fa-u-turn-up-right::before {
+  content: "\e7f6";
+}
+
 .fa-ufo::before {
   content: "\e047";
 }
@@ -25752,6 +28633,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-unicorn::before {
   content: "\f727";
+}
+
+.fa-unicycle::before {
+  content: "\e7c7";
 }
 
 .fa-uniform-martial-arts::before {
@@ -25806,6 +28691,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f30c";
 }
 
+.fa-up-long-to-line::before {
+  content: "\e6c6";
+}
+
 .fa-up-right::before {
   content: "\e2be";
 }
@@ -25850,6 +28739,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f4fb";
 }
 
+.fa-user-beard::before {
+  content: "\e7a8";
+}
+
 .fa-user-beard-bolt::before {
   content: "\e689";
 }
@@ -25866,6 +28759,18 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e3d2";
 }
 
+.fa-user-chef-hair-long::before {
+  content: "\e7a9";
+}
+
+.fa-user-circle-minus::before {
+  content: "\e7aa";
+}
+
+.fa-user-circle-plus::before {
+  content: "\e7ab";
+}
+
 .fa-user-clock::before {
   content: "\f4fd";
 }
@@ -25878,6 +28783,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f6a4";
 }
 
+.fa-user-dashed::before {
+  content: "\e7ac";
+}
+
 .fa-user-doctor::before {
   content: "\f0f0";
 }
@@ -25888,6 +28797,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-user-doctor-hair-long::before {
   content: "\e459";
+}
+
+.fa-user-doctor-hair-mullet::before {
+  content: "\e7ad";
 }
 
 .fa-user-doctor-message::before {
@@ -25930,6 +28843,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e45c";
 }
 
+.fa-user-hat-tie::before {
+  content: "\e7ae";
+}
+
+.fa-user-hat-tie-magnifying-glass::before {
+  content: "\e7af";
+}
+
 .fa-user-headset::before {
   content: "\f82d";
 }
@@ -25946,12 +28867,8 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f728";
 }
 
-.fa-user-large::before {
-  content: "\f406";
-}
-
-.fa-user-large-slash::before {
-  content: "\f4fa";
+.fa-user-key::before {
+  content: "\e7b0";
 }
 
 .fa-user-lock::before {
@@ -25960,6 +28877,14 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-user-magnifying-glass::before {
   content: "\e5c5";
+}
+
+.fa-user-message::before {
+  content: "\e7b1";
+}
+
+.fa-user-microphone::before {
+  content: "\e7b2";
 }
 
 .fa-user-minus::before {
@@ -25994,8 +28919,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e2c0";
 }
 
+.fa-user-pilot-hair-long::before {
+  content: "\e7b3";
+}
+
 .fa-user-pilot-tie::before {
   content: "\e2c1";
+}
+
+.fa-user-pilot-tie-hair-long::before {
+  content: "\e7b4";
 }
 
 .fa-user-plus::before {
@@ -26006,8 +28939,20 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e333";
 }
 
+.fa-user-police-hair-long::before {
+  content: "\e7b5";
+}
+
 .fa-user-police-tie::before {
   content: "\e334";
+}
+
+.fa-user-police-tie-hair-long::before {
+  content: "\e7b6";
+}
+
+.fa-user-question::before {
+  content: "\e7b7";
 }
 
 .fa-user-robot::before {
@@ -26030,6 +28975,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f505";
 }
 
+.fa-user-sith::before {
+  content: "\e7b8";
+}
+
 .fa-user-slash::before {
   content: "\f506";
 }
@@ -26050,8 +28999,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e460";
 }
 
+.fa-user-tie-hair-mullet::before {
+  content: "\e7b9";
+}
+
 .fa-user-unlock::before {
   content: "\e058";
+}
+
+.fa-user-viewfinder::before {
+  content: "\e775";
 }
 
 .fa-user-visor::before {
@@ -26068,6 +29025,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-user-vneck-hair-long::before {
   content: "\e463";
+}
+
+.fa-user-vneck-hair-mullet::before {
+  content: "\e7ba";
 }
 
 .fa-user-xmark::before {
@@ -26142,24 +29103,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\f6a6";
 }
 
+.fa-van::before {
+  content: "\e7c8";
+}
+
 .fa-van-shuttle::before {
   content: "\f5b6";
 }
 
 .fa-vault::before {
   content: "\e2c5";
-}
-
-.fa-vector-circle::before {
-  content: "\e2c6";
-}
-
-.fa-vector-polygon::before {
-  content: "\e2c7";
-}
-
-.fa-vector-square::before {
-  content: "\f5cb";
 }
 
 .fa-vent-damper::before {
@@ -26194,6 +29147,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e596";
 }
 
+.fa-vial-vertical::before {
+  content: "\e762";
+}
+
 .fa-vial-virus::before {
   content: "\e597";
 }
@@ -26214,8 +29171,16 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
   content: "\e2c9";
 }
 
+.fa-video-down-to-line::before {
+  content: "\e776";
+}
+
 .fa-video-plus::before {
   content: "\f4e1";
+}
+
+.fa-video-question::before {
+  content: "\e777";
 }
 
 .fa-video-slash::before {
@@ -26376,6 +29341,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-water-ladder::before {
   content: "\f5c5";
+}
+
+.fa-water-temperature::before {
+  content: "\e82a";
 }
 
 .fa-watermelon-slice::before {
@@ -26552,6 +29521,10 @@ Total Icons (all combinations)  : 53663 ((3323 * 4 * 4) + 495)
 
 .fa-wine-glass-empty::before {
   content: "\f5ce";
+}
+
+.fa-wireless::before {
+  content: "\e7df";
 }
 
 .fa-won-sign::before {

@@ -15,56 +15,69 @@ font files available on the website _(anyone can download these, anytime)_ and c
 guidelines/documentation on
 [font icons on the web using CSS pseudo-elements](https://fontawesome.com/docs/web/add-icons/pseudo-elements). We are
 using a the FontAwesome public API with Python and read out those icon names and their unicode equivalent and used SASS
-to generate those 30,000+ CSS classes for those icons.
-
+to generate those 60,000+ CSS classes for those icons.
 
 | Fields          | Font Awesome | Supacons Core | Supacons |
 | --------------- | ------------ | ------------- | -------- |
-| Version         | 6            | 6             | 6        |
-| Release Version | 6.7.2        | 6.7.2         | 6.7.2    |
+| Version         | 7            | 7             | 7        |
+| Release Version | 7.1.0        | 7.1.0         | 7.1.0    |
 
 | Fields                         | Icon Status |
 | ------------------------------ | ----------- |
-| Total Generic Icons            | 3,323       |
-| Total Brand Icons              | 495         |
-| Total Icons                    | 3,814       |
-| Total Icons (all combinations) | 53,663      |
+| Total Generic Icons            | 3,692       |
+| Total Brand Icons              | 515         |
+| Total Icons                    | 4287        |
+| Total Icons (all combinations) | 63,119      |
 
 ---
 
 ## Table of Contents
 
-- [Supacons Core](#supacons-core)
-    - [Approach](#approach)
-  - [Table of Contents](#table-of-contents)
-  - [Usage](#usage)
-  - [Styling](#styling)
-  - [Icons](#icons)
-    - [All](#all)
-    - [Brands](#brands)
-    - [Classic](#classic)
-      - [Solid](#solid)
-      - [Regular](#regular)
-      - [Light](#light)
-      - [Thin](#thin)
-    - [Duotone](#duotone)
-      - [Solid](#solid-1)
-      - [Regular](#regular-1)
-      - [Light](#light-1)
-      - [Thin](#thin-1)
-    - [Sharp Duotone](#sharp-duotone)
-      - [Solid](#solid-2)
-      - [Regular](#regular-2)
-      - [Light](#light-2)
-      - [Thin](#thin-2)
-    - [Sharp](#sharp)
-      - [Solid](#solid-3)
-      - [Regular](#regular-3)
-      - [Light](#light-3)
-      - [Thin](#thin-3)
-  - [Testing](#testing)
-  - [Todos](#todos)
-  - [MIT License](#mit-license)
+-   [Supacons Core](#supacons-core)
+    -   [Approach](#approach)
+    -   [Table of Contents](#table-of-contents)
+    -   [Usage](#usage)
+    -   [Styling](#styling)
+    -   [Icons](#icons)
+        -   [All](#all)
+        -   [Brands](#brands)
+        -   [Classic](#classic)
+            -   [Solid](#solid)
+            -   [Regular](#regular)
+            -   [Light](#light)
+            -   [Thin](#thin)
+        -   [Duotone](#duotone)
+            -   [Solid](#solid-1)
+            -   [Regular](#regular-1)
+            -   [Light](#light-1)
+            -   [Thin](#thin-1)
+        -   [Sharp Duotone](#sharp-duotone)
+            -   [Solid](#solid-2)
+            -   [Regular](#regular-2)
+            -   [Light](#light-2)
+            -   [Thin](#thin-2)
+        -   [Sharp](#sharp)
+            -   [Solid](#solid-3)
+            -   [Regular](#regular-3)
+            -   [Light](#light-3)
+            -   [Thin](#thin-3)
+        -   [Chisel](#chisel)
+        -   [Etch](#etch)
+        -   [Jelly](#jelly)
+        -   [Jelly Duo](#jelly-duo)
+        -   [Jelly Fill](#jelly-fill)
+        -   [Notdog](#notdog)
+        -   [Notdog Duo](#notdog-duo)
+        -   [Slab](#slab)
+        -   [Slab Press](#slab-press)
+        -   [Thumbprint](#thumbprint)
+        -   [Utility](#utility)
+        -   [Utility Duo](#utility-duo)
+        -   [Utility Fill](#utility-fill)
+        -   [Whiteboard](#whiteboard)
+    -   [Testing](#testing)
+    -   [Todos](#todos)
+    -   [MIT License](#mit-license)
 
 ## Usage
 
@@ -73,7 +86,7 @@ minimal footprint _(provided that, you use the minified versions in `dist/` fold
 select your preferred icon.
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/supacons.all.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/supacons.all.css" />
 ```
 
 Use the icons as you use a standard Font Awesome icons. The syntax of using Supacons icons is 100% similar to using
@@ -83,7 +96,7 @@ Font Awesome icons. _(i.e.; you can actually go to [`Font Awesome 6`](https://fo
 ```html
 <html>
     <head>
-        <link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/supacons.all.css" />
+        <link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/supacons.all.css" />
     </head>
     <body>
         <i class="fa-solid fa-abacus"></i>
@@ -149,20 +162,20 @@ i::after {
 Contains all the 3,804 different types of icons _(includes; classic versions of solid, regular, light, thin, duotone icons,
 brand icons & sharp versions of solid, regular, light, thin & duotone icons)_ of Font Awesome 6 Pro, altogether making a total of 33,612 icons.
 
-`https://poseidon-code.github.io/supacons/dist/supacons.all.css`
+`https://poseidon-code.github.io/supacons-core/dist/supacons.all.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/supacons.all.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/supacons.all.css" />
 ```
 
 ### Brands
 
 Contains all the 495 brand icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/brands/supacons.brands.css`
+`https://poseidon-code.github.io/supacons-core/dist/brands/supacons.brands.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/brands/supacons.brands.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/brands/supacons.brands.css" />
 ```
 
 ### Classic
@@ -171,42 +184,41 @@ Contains all the 495 brand icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
 Contains all the 3,323 solid icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/classic/supacons.solid.css`
+`https://poseidon-code.github.io/supacons-core/dist/classic/supacons.solid.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/classic/supacons.solid.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/classic/supacons.solid.css" />
 ```
 
 #### Regular
 
 Contains all the 3,323 regular icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/classic/supacons.regular.css`
+`https://poseidon-code.github.io/supacons-core/dist/classic/supacons.regular.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/classic/supacons.regular.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/classic/supacons.regular.css" />
 ```
 
 #### Light
 
 Contains all the 3,323 light icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/classic/supacons.light.css`
+`https://poseidon-code.github.io/supacons-core/dist/classic/supacons.light.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/classic/supacons.light.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/classic/supacons.light.css" />
 ```
 
 #### Thin
 
 Contains all the 3,323 thin icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/classic/supacons.thin.css`
+`https://poseidon-code.github.io/supacons-core/dist/classic/supacons.thin.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/classic/supacons.thin.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/classic/supacons.thin.css" />
 ```
-
 
 ### Duotone
 
@@ -214,42 +226,41 @@ Contains all the 3,323 thin icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
 Contains all the 3,323 solid icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/duotone/supacons.solid.css`
+`https://poseidon-code.github.io/supacons-core/dist/duotone/supacons.solid.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/duotone/supacons.solid.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/duotone/supacons.solid.css" />
 ```
 
 #### Regular
 
 Contains all the 3,323 regular icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/duotone/supacons.regular.css`
+`https://poseidon-code.github.io/supacons-core/dist/duotone/supacons.regular.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/duotone/supacons.regular.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/duotone/supacons.regular.css" />
 ```
 
 #### Light
 
 Contains all the 3,323 light icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/duotone/supacons.light.css`
+`https://poseidon-code.github.io/supacons-core/dist/duotone/supacons.light.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/duotone/supacons.light.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/duotone/supacons.light.css" />
 ```
 
 #### Thin
 
 Contains all the 3,323 thin icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/duotone/supacons.thin.css`
+`https://poseidon-code.github.io/supacons-core/dist/duotone/supacons.thin.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/duotone/supacons.thin.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/duotone/supacons.thin.css" />
 ```
-
 
 ### Sharp Duotone
 
@@ -257,40 +268,40 @@ Contains all the 3,323 thin icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
 Contains all the 3,323 solid icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/sharp-duotone/supacons.solid.css`
+`https://poseidon-code.github.io/supacons-core/dist/sharp-duotone/supacons.solid.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/sharp-duotone/supacons.solid.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/sharp-duotone/supacons.solid.css" />
 ```
 
 #### Regular
 
 Contains all the 3,323 regular icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/sharp-duotone/supacons.regular.css`
+`https://poseidon-code.github.io/supacons-core/dist/sharp-duotone/supacons.regular.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/sharp-duotone/supacons.regular.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/sharp-duotone/supacons.regular.css" />
 ```
 
 #### Light
 
 Contains all the 3,323 light icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/sharp-duotone/supacons.light.css`
+`https://poseidon-code.github.io/supacons-core/dist/sharp-duotone/supacons.light.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/sharp-duotone/supacons.light.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/sharp-duotone/supacons.light.css" />
 ```
 
 #### Thin
 
 Contains all the 3,323 thin icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/sharp-duotone/supacons.thin.css`
+`https://poseidon-code.github.io/supacons-core/dist/sharp-duotone/supacons.thin.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/sharp-duotone/supacons.thin.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/sharp-duotone/supacons.thin.css" />
 ```
 
 ### Sharp
@@ -299,42 +310,181 @@ Contains all the 3,323 thin icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
 Contains all the 3,323 sharp solid icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/sharp/supacons.solid.css`
+`https://poseidon-code.github.io/supacons-core/dist/sharp/supacons.solid.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/sharp/supacons.solid.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/sharp/supacons.solid.css" />
 ```
 
 #### Regular
 
 Contains all the 3,323 sharp regular icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/sharp/supacons.regular.css`
+`https://poseidon-code.github.io/supacons-core/dist/sharp/supacons.regular.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/sharp/supacons.regular.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/sharp/supacons.regular.css" />
 ```
 
 #### Light
 
 Contains all the 3,323 sharp light icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/sharp/supacons.light.css`
+`https://poseidon-code.github.io/supacons-core/dist/sharp/supacons.light.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/sharp/supacons.light.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/sharp/supacons.light.css" />
 ```
 
 #### Thin
 
 Contains all the 3,323 sharp thin icons of Font Awesome 6 Pro _(includes Pro icons)_.
 
-`https://poseidon-code.github.io/supacons/dist/sharp/supacons.thin.css`
+`https://poseidon-code.github.io/supacons-core/dist/sharp/supacons.thin.css`
 
 ```html
-<link rel="stylesheet" href="https://poseidon-code.github.io/supacons/dist/sharp/supacons.thin.css" />
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/sharp/supacons.thin.css" />
 ```
 
+### Chisel
+
+Contains all the 3,323 chisel icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/chisel/supacons.regular.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/chisel/supacons.regular.css" />
+```
+
+### Etch
+
+Contains all the 3,323 etch icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/etch/supacons.solid.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/etch/supacons.solid.css" />
+```
+
+### Jelly
+
+Contains all the 3,323 jelly icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/jelly/supacons.regular.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/jelly/supacons.regular.css" />
+```
+
+### Jelly Duo
+
+Contains all the 3,323 jelly-duo icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/jelly-duo/supacons.regular.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/jelly-duo/supacons.regular.css" />
+```
+
+### Jelly Fill
+
+Contains all the 3,323 jelly-fill icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/jelly-fill/supacons.regular.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/jelly-fill/supacons.regular.css" />
+```
+
+### Notdog
+
+Contains all the 3,323 notdog icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/notdog/supacons.solid.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/notdog/supacons.solid.css" />
+```
+
+### Notdog Duo
+
+Contains all the 3,323 notdog-duo icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/notdog-duo/supacons.solid.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/notdog-duo/supacons.solid.css" />
+```
+
+### Slab
+
+Contains all the 3,323 slab icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/slab/supacons.regular.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/slab/supacons.regular.css" />
+```
+
+### Slab Press
+
+Contains all the 3,323 slab-press icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/slab-press/supacons.regular.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/slab-press/supacons.regular.css" />
+```
+
+### Thumbprint
+
+Contains all the 3,323 thumbprint icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/thumbprint/supacons.light.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/thumbprint/supacons.light.css" />
+```
+
+### Utility
+
+Contains all the 3,323 utility icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/utility/supacons.semibold.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/utility/supacons.semibold.css" />
+```
+
+### Utility Duo
+
+Contains all the 3,323 utility-duo icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/utility-duo/supacons.semibold.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/utility-duo/supacons.semibold.css" />
+```
+
+### Utility Fill
+
+Contains all the 3,323 utility-fill icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/utility-fill/supacons.semibold.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/utility-fill/supacons.semibold.css" />
+```
+
+### Whiteboard
+
+Contains all the 3,323 whiteboard icons of Font Awesome 6 Pro _(includes Pro icons)_.
+
+`https://poseidon-code.github.io/supacons-core/dist/whiteboard/supacons.semibold.css`
+
+```html
+<link rel="stylesheet" href="https://poseidon-code.github.io/supacons-core/dist/whiteboard/supacons.semibold.css" />
+```
 
 ## Testing
 
